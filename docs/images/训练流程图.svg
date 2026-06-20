@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900">
+  <defs>
+    <style>
+      .title { font: bold 22px sans-serif; text-anchor: middle; fill: #1a1a2e; }
+      .subtitle { font: 14px sans-serif; text-anchor: middle; fill: #555; }
+      .step-title { font: bold 13px sans-serif; text-anchor: middle; }
+      .step-desc { font: 10px sans-serif; text-anchor: middle; fill: #444; }
+      .arrow { stroke: #4a6fa5; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-green { stroke: #4CAF50; stroke-width: 2; fill: none; marker-end: url(#arrowhead-green); }
+      .decision-text { font: 12px sans-serif; text-anchor: middle; fill: #333; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4a6fa5" />
+    </marker>
+    <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4CAF50" />
+    </marker>
+    <marker id="arrowhead-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#FF9800" />
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="500" y="40" class="title">YOLO 可视化训练工具 — 训练流程图</text>
+  <text x="500" y="62" class="subtitle">从环境检查到模型部署的完整训练流程</text>
+
+  <!-- 开始 -->
+  <ellipse cx="500" cy="100" rx="55" ry="26" fill="#4CAF50" opacity="0.9" filter="url(#shadow)"/>
+  <text x="500" y="105" style="font:bold 13px sans-serif; text-anchor:middle; fill:white;">开始训练</text>
+
+  <!-- 步骤1：环境检查 -->
+  <rect x="380" y="146" width="240" height="54" rx="10" ry="10" fill="#e3f2fd" stroke="#1976D2" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="170" style="font:bold 13px sans-serif; text-anchor:middle; fill:#1565C0;">① 环境检查</text>
+  <text x="500" y="188" style="font:11px sans-serif; text-anchor:middle; fill:#555;">（自动检测 / 手动填写 / 载入方案）</text>
+
+  <!-- 箭头：开始 → 步骤1 -->
+  <path d="M 500 126 L 500 146" class="arrow"/>
+
+  <!-- 判断：环境是否适合 -->
+  <polygon points="500,210 560,240 500,270 440,240" fill="#fff9c4" stroke="#F9A825" stroke-width="2"/>
+  <text x="500" y="242" style="font:bold 11px sans-serif; text-anchor:middle; fill:#F57F17;">环境适合训练？</text>
+
+  <path d="M 560 240 L 620 240 L 620 380 L 380 380 L 380 240 L 440 240" stroke="#f44336" stroke-width="1.5" fill="none" stroke-dasharray="4,3"/>
+  <text x="595" y="235" style="font:10px sans-serif; fill:#f44336;">否，给出警告</text>
+  <path d="M 380 380 L 380 346" stroke="#f44336" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" transform="rotate(90 380 380)"/>
+  <rect x="390" y="352" width="100" height="24" rx="5" ry="5" fill="#ffcdd2" stroke="#f44336" stroke-width="1"/>
+  <text x="440" y="368" style="font:10px sans-serif; text-anchor:middle; fill:#b71c1c;">调整参数/环境</text>
+
+  <!-- 箭头：环境检查 → 判断 -->
+  <path d="M 500 200 L 500 210" class="arrow"/>
+
+  <!-- 箭头：是 → 步骤2 -->
+  <path d="M 500 270 L 500 290" class="arrow-green"/>
+
+  <!-- 步骤2：选择模型 -->
+  <rect x="370" y="290" width="260" height="54" rx="10" ry="10" fill="#e8f5e9" stroke="#388E3C" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="314" style="font:bold 13px sans-serif; text-anchor:middle; fill:#2E7D32;">② 选择模型</text>
+  <text x="500" y="332" style="font:11px sans-serif; text-anchor:middle; fill:#555;">（浏览模型库 / 预览YAML / 推荐筛选）</text>
+
+  <!-- 箭头：步骤1 → 步骤2 -->
+  <path d="M 500 346 L 500 360" class="arrow"/>
+
+  <!-- 步骤3：配置训练参数 -->
+  <rect x="350" y="360" width="300" height="65" rx="10" ry="10" fill="#fff3e0" stroke="#F57C00" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="384" style="font:bold 13px sans-serif; text-anchor:middle; fill:#E65100;">③ 配置训练参数</text>
+  <text x="370" y="402" style="font:10px sans-serif; fill:#e65100;">  ▪ 数据集路径（自动验证）</text>
+  <text x="370" y="418" style="font:10px sans-serif; fill:#e65100;">  ▪ epochs / batch / img_size / workers</text>
+  <text x="370" y="434" style="font:10px sans-serif; fill:#e65100;">  ▪ 优化器 / 学习率 / 数据增强</text>
+
+  <!-- 箭头：步骤2 → 步骤3 -->
+  <path d="M 500 415 L 500 435" class="arrow"/>
+
+  <!-- 步骤4：开始训练 -->
+  <rect x="370" y="435" width="260" height="54" rx="10" ry="10" fill="#fce4ec" stroke="#E91E63" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="459" style="font:bold 13px sans-serif; text-anchor:middle; fill:#AD1457;">④ 开始训练</text>
+  <text x="500" y="477" style="font:11px sans-serif; text-anchor:middle; fill:#555;">（后台执行 / 实时日志 / 指标回调）</text>
+
+  <!-- 训练进行中（侧边说明） -->
+  <rect x="660" y="420" width="180" height="80" rx="8" ry="8" fill="#f3e5f5" stroke="#7b1fa2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="750" y="442" style="font:bold 11px sans-serif; text-anchor:middle; fill:#4a148c;">训练进行中...</text>
+  <text x="670" y="462" style="font:10px sans-serif; fill:#333;">  ⏳ Epoch 进度条</text>
+  <text x="670" y="478" style="font:10px sans-serif; fill:#333;">  📊 实时 Loss 曲线</text>
+  <text x="670" y="494" style="font:10px sans-serif; fill:#333;">  🔍 实时 mAP 曲线</text>
+
+  <!-- 箭头：步骤3 → 步骤4 -->
+  <path d="M 500 500 L 500 520" class="arrow"/>
+
+  <!-- 步骤5：训练过程监控 -->
+  <rect x="350" y="520" width="300" height="65" rx="10" ry="10" fill="#e8eaf6" stroke="#3f51b5" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="544" style="font:bold 13px sans-serif; text-anchor:middle; fill:#283593;">⑤ 训练过程监控</text>
+  <text x="370" y="562" style="font:10px sans-serif; fill:#333;">  ▪ 实时日志输出（SciQtTextEdit）</text>
+  <text x="370" y="578" style="font:10px sans-serif; fill:#333;">  ▪ Matplotlib 嵌入图表（Loss/mAP）</text>
+
+  <!-- 判断：训练是否完成 -->
+  <polygon points="500,600 560,630 500,660 440,630" fill="#ffccbc" stroke="#E64A19" stroke-width="2"/>
+  <text x="500" y="622" style="font:bold 11px sans-serif; text-anchor:middle; fill:#BF360C;">训练完成？</text>
+  <text x="570" y="625" style="font:10px sans-serif; fill:#4CAF50;">是</text>
+  <text x="420" y="625" style="font:10px sans-serif; fill:#f44336;">否（中断/报错）</text>
+
+  <!-- 箭头：步骤4 → 判断 -->
+  <path d="M 500 585 L 500 600" class="arrow"/>
+
+  <!-- 中断处理 -->
+  <path d="M 440 630 L 340 630 L 340 570 L 350 570" stroke="#f44336" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+  <rect x="230" y="558" width="110" height="28" rx="5" ry="5" fill="#ffcdd2" stroke="#f44336" stroke-width="1"/>
+  <text x="285" y="576" style="font:10px sans-serif; text-anchor:middle; fill:#b71c1c;">保存中断检查点</text>
+
+  <!-- 箭头：判断 → 步骤6 -->
+  <path d="M 560 630 L 620 630 L 620 680 L 440 680 L 440 720" stroke="#4CAF50" stroke-width="1.5" fill="none" marker-end="url(#arrowhead-green)"/>
+
+  <!-- 步骤6：结果分析 -->
+  <rect x="350" y="720" width="300" height="65" rx="10" ry="10" fill="#e0f2f1" stroke="#00897b" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="744" style="font:bold 13px sans-serif; text-anchor:middle; fill:#00695C;">⑥ 结果分析</text>
+  <text x="370" y="762" style="font:10px sans-serif; fill:#333;">  ▪ 最佳 epoch / 最终 mAP</text>
+  <text x="370" y="778" style="font:10px sans-serif; fill:#333;">  ▪ PR 曲线 / F1 曲线 / 混淆矩阵</text>
+
+  <!-- 箭头：步骤6 → 步骤7 -->
+  <path d="M 500 785 L 500 800" class="arrow-green"/>
+
+  <!-- 步骤7：模型部署/导出 -->
+  <rect x="350" y="800" width="300" height="54" rx="10" ry="10" fill="#fff8e1" stroke="#FF8F00" stroke-width="2" filter="url(#shadow)"/>
+  <text x="500" y="824" style="font:bold 13px sans-serif; text-anchor:middle; fill:#FF6F00;">⑦ 模型导出/部署</text>
+  <text x="500" y="842" style="font:11px sans-serif; text-anchor:middle; fill:#555;">（ONNX / TensorRT / OpenVINO）</text>
+
+  <!-- 结束 -->
+  <ellipse cx="500" cy="880" rx="55" ry="26" fill="#4CAF50" opacity="0.9" filter="url(#shadow)"/>
+  <text x="500" y="885" style="font:bold 13px sans-serif; text-anchor:middle; fill:white;">完成</text>
+
+  <!-- 箭头：步骤7 → 结束 -->
+  <path d="M 500 854 L 500 868" class="arrow"/>
+
+  <!-- 右侧：工具箱功能 -->
+  <rect x="720" y="520" width="240" height="200" rx="10" ry="10" fill="#fce4ec" stroke="#E91E63" stroke-width="2" filter="url(#shadow)"/>
+  <text x="840" y="548" style="font:bold 14px sans-serif; text-anchor:middle; fill:#880e4f;">🔧 工具箱功能</text>
+  <line x1="730" y1="558" x2="950" y2="558" stroke="#E91E63" stroke-width="1"/>
+
+  <rect x="730" y="568" width="220" height="30" rx="6" ry="6" fill="#f8bbd0" stroke="#E91E63" stroke-width="1"/>
+  <text x="840" y="588" style="font:11px sans-serif; text-anchor:middle; fill:#880e4f;">🖥️ 模型推理（图片/视频）</text>
+
+  <rect x="730" y="606" width="220" height="30" rx="6" ry="6" fill="#f8bbd0" stroke="#E91E63" stroke-width="1"/>
+  <text x="840" y="626" style="font:11px sans-serif; text-anchor:middle; fill:#880e4f;">🔥 Grad-CAM 热力图</text>
+
+  <rect x="730" y="644" width="220" height="30" rx="6" ry="6" fill="#f8bbd0" stroke="#E91E63" stroke-width="1"/>
+  <text x="840" y="664" style="font:11px sans-serif; text-anchor:middle; fill:#880e4f;">⚡ FPS 性能测试</text>
+
+  <rect x="730" y="682" width="220" height="30" rx="6" ry="6" fill="#f8bbd0" stroke="#E91E63" stroke-width="1"/>
+  <text x="840" y="702" style="font:11px sans-serif; text-anchor:middle; fill:#880e4f;">📦 模型格式导出</text>
+
+  <!-- 连接线：结果分析 → 工具箱 -->
+  <path d="M 650 740 C 700 740, 710 580, 720 580" stroke="#E91E63" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+
+  <!-- 底部图例 -->
+  <rect x="50" y="870" width="900" height="8" rx="4" ry="4" fill="#e0e0e0"/>
+  <text x="60" y="895" style="font:11px sans-serif; fill:#555;">图例：</text>
+  <rect x="100" y="886" width="18" height="12" fill="#4CAF50" opacity="0.7" rx="3"/>
+  <text x="123" y="897" style="font:11px sans-serif; fill:#555;">开始/结束</text>
+  <polygon points="155,892 175,902 155,912 135,902" fill="#fff9c4" stroke="#F9A825" stroke-width="1"/>
+  <text x="180" y="897" style="font:11px sans-serif; fill:#555;">判断</text>
+  <rect x="220" y="886" width="18" height="12" fill="#e3f2fd" stroke="#1976D2" stroke-width="1" rx="3"/>
+  <text x="243" y="897" style="font:11px sans-serif; fill:#555;">操作步骤</text>
+
+</svg>

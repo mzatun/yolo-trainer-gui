@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <defs>
+    <style>
+      .title { font: bold 22px sans-serif; text-anchor: middle; fill: #1a1a2e; }
+      .subtitle { font: 14px sans-serif; text-anchor: middle; fill: #555; }
+      .layer-title { font: bold 16px sans-serif; text-anchor: middle; fill: #1a1a2e; }
+      .box-title { font: bold 13px sans-serif; text-anchor: middle; fill: #1a1a2e; }
+      .box-text { font: 11px sans-serif; text-anchor: middle; fill: #333; }
+      .arrow { stroke: #4a6fa5; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .layer-rect { rx: 10; ry: 10; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4a6fa5" />
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="450" y="40" class="title">YOLO 可视化训练工具 — 系统架构图</text>
+  <text x="450" y="62" class="subtitle">四层架构：表示层 → 业务层 → 引擎层 → 数据层</text>
+
+  <!-- ===== 第一层：表示层 (UI Layer) ===== -->
+  <rect x="50" y="90" width="800" height="110" rx="12" ry="12" fill="#e8f4f8" stroke="#2196F3" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="115" class="layer-title">🖥️ 表示层 (UI Layer) — PySide6</text>
+
+  <!-- 5个Tab -->
+  <rect x="80" y="130" width="130" height="55" rx="8" ry="8" fill="#bbdefb" stroke="#1976D2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="145" y="152" class="box-title">环境检查</text>
+  <text x="145" y="170" class="box-text">EnvCheckTab</text>
+
+  <rect x="230" y="130" width="130" height="55" rx="8" ry="8" fill="#bbdefb" stroke="#1976D2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="295" y="152" class="box-title">模型选择</text>
+  <text x="295" y="170" class="box-text">ModelTab</text>
+
+  <rect x="380" y="130" width="130" height="55" rx="8" ry="8" fill="#bbdefb" stroke="#1976D2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="445" y="152" class="box-title">训练配置</text>
+  <text x="445" y="170" class="box-text">TrainTab</text>
+
+  <rect x="530" y="130" width="130" height="55" rx="8" ry="8" fill="#bbdefb" stroke="#1976D2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="595" y="152" class="box-title">统计分析</text>
+  <text x="595" y="170" class="box-text">StatsTab</text>
+
+  <rect x="680" y="130" width="130" height="55" rx="8" ry="8" fill="#bbdefb" stroke="#1976D2" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="745" y="152" class="box-title">工具箱</text>
+  <text x="745" y="170" class="box-text">ToolboxTab</text>
+
+  <!-- 箭头：表示层 → 业务层 -->
+  <path d="M 450 245 L 450 275" class="arrow"/>
+
+  <!-- ===== 第二层：业务层 (Business Layer) ===== -->
+  <rect x="50" y="275" width="800" height="130" rx="12" ry="12" fill="#fff3e0" stroke="#FF9800" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="300" class="layer-title">⚙️ 业务层 (Business Layer) — Services</text>
+
+  <rect x="80" y="315" width="140" height="75" rx="8" ry="8" fill="#ffe0b2" stroke="#F57C00" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="150" y="338" class="box-title">环境管理服务</text>
+  <text x="150" y="356" class="box-text">Environment</text>
+  <text x="150" y="374" class="box-text">Manager</text>
+
+  <rect x="250" y="315" width="140" height="75" rx="8" ry="8" fill="#ffe0b2" stroke="#F57C00" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="320" y="338" class="box-title">参数推荐引擎</text>
+  <text x="320" y="356" class="box-text">Param</text>
+  <text x="320" y="374" class="box-text">Recommender</text>
+
+  <rect x="420" y="315" width="140" height="75" rx="8" ry="8" fill="#ffe0b2" stroke="#F57C00" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="490" y="338" class="box-title">数据集管理器</text>
+  <text x="490" y="356" class="box-text">Dataset</text>
+  <text x="490" y="374" class="box-text">Manager</text>
+
+  <rect x="590" y="315" width="140" height="75" rx="8" ry="8" fill="#ffe0b2" stroke="#F57C00" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="660" y="338" class="box-title">结果分析服务</text>
+  <text x="660" y="356" class="box-text">Results</text>
+  <text x="660" y="374" class="box-text">Analyzer</text>
+
+  <rect x="760" y="315" width="65" height="75" rx="8" ry="8" fill="#ffe0b2" stroke="#F57C00" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="792" y="352" class="box-text">Database</text>
+  <text x="792" y="370" class="box-text">Service</text>
+
+  <!-- 箭头：业务层 → 引擎层 -->
+  <path d="M 450 545 L 450 575" class="arrow"/>
+
+  <!-- ===== 第三层：引擎层 (Engine Layer) ===== -->
+  <rect x="50" y="405" width="800" height="155" rx="12" ry="12" fill="#e8f5e9" stroke="#4CAF50" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="430" class="layer-title">⚡ 引擎层 (Engine Layer) — Core</text>
+
+  <rect x="80" y="445" width="130" height="65" rx="8" ry="8" fill="#c8e6c9" stroke="#388E3C" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="145" y="468" class="box-title">环境检测引擎</text>
+  <text x="145" y="486" class="box-text">EnvDetector</text>
+
+  <rect x="230" y="445" width="130" height="65" rx="8" ry="8" fill="#c8e6c9" stroke="#388E3C" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="295" y="468" class="box-title">训练执行器</text>
+  <text x="295" y="486" class="box-text">TrainRunner</text>
+
+  <rect x="380" y="445" width="130" height="65" rx="8" ry="8" fill="#c8e6c9" stroke="#388E3C" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="445" y="468" class="box-title">推理执行器</text>
+  <text x="445" y="486" class="box-text">Predictor</text>
+
+  <rect x="530" y="445" width="130" height="65" rx="8" ry="8" fill="#c8e6c9" stroke="#388E3C" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="595" y="468" class="box-title">模型导出器</text>
+  <text x="595" y="486" class="box-text">Exporter</text>
+
+  <rect x="680" y="445" width="140" height="65" rx="8" ry="8" fill="#c8e6c9" stroke="#388E3C" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="750" y="468" class="box-title">Grad-CAM 引擎</text>
+  <text x="750" y="486" class="box-text">GradCamEngine</text>
+
+  <rect x="240" y="520" width="140" height="28" rx="6" ry="6" fill="#a5d6a7" stroke="#388E3C" stroke-width="1.2"/>
+  <text x="310" y="539" class="box-text">FPS 性能测试引擎</text>
+
+  <rect x="410" y="520" width="120" height="28" rx="6" ry="6" fill="#a5d6a7" stroke="#388E3C" stroke-width="1.2"/>
+  <text x="470" y="539" class="box-text">Callback 系统</text>
+
+  <rect x="550" y="520" width="120" height="28" rx="6" ry="6" fill="#a5d6a7" stroke="#388E3C" stroke-width="1.2"/>
+  <text x="610" y="539" class="box-text">日志系统</text>
+
+  <!-- 箭头：引擎层 → 数据层 -->
+  <path d="M 300 565 L 300 595" class="arrow"/>
+  <path d="M 600 565 L 600 595" class="arrow"/>
+
+  <!-- ===== 第四层：数据层 (Data Layer) ===== -->
+  <rect x="50" y="595" width="800" height="80" rx="12" ry="12" fill="#fce4ec" stroke="#E91E63" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="620" class="layer-title">💾 数据层 (Data Layer)</text>
+
+  <rect x="100" y="630" width="140" height="33" rx="6" ry="6" fill="#f8bbd0" stroke="#C2185B" stroke-width="1.2"/>
+  <text x="170" y="652" class="box-text">SQLite 数据库 (training_records.db)</text>
+
+  <rect x="270" y="630" width="120" height="33" rx="6" ry="6" fill="#f8bbd0" stroke="#C2185B" stroke-width="1.2"/>
+  <text x="330" y="652" class="box-text">YAML 模型库</text>
+
+  <rect x="410" y="630" width="120" height="33" rx="6" ry="6" fill="#f8bbd0" stroke="#C2185B" stroke-width="1.2"/>
+  <text x="470" y="652" class="box-text">数据集目录</text>
+
+  <rect x="550" y="630" width="120" height="33" rx="6" ry="6" fill="#f8bbd0" stroke="#C2185B" stroke-width="1.2"/>
+  <text x="610" y="652" class="box-text">训练输出目录</text>
+
+  <rect x="690" y="630" width="130" height="33" rx="6" ry="6" fill="#f8bbd0" stroke="#C2185B" stroke-width="1.2"/>
+  <text x="755" y="652" class="box-text">配置文件 (INI)</text>
+
+  <!-- 右侧：第三方依赖 -->
+  <rect x="680" y="90" width="180" height="110" rx="10" ry="10" fill="#f3e5f5" stroke="#9C27B0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="770" y="115" class="layer-title">📦 核心依赖</text>
+
+  <text x="690" y="140" style="font:12px sans-serif; fill:#4a148c;">  ▪ ultralytics (YOLOv8~v11)</text>
+  <text x="690" y="160" style="font:12px sans-serif; fill:#4a148c;">  ▪ PyTorch (CUDA)</text>
+  <text x="690" y="180" style="font:12px sans-serif; fill:#4a148c;">  ▪ PySide6 (GUI)</text>
+  <text x="690" y="192" style="font:12px sans-serif; fill:#4a148c;">  ▪ pytorch-grad-cam</text>
+
+  <!-- 底部图例 -->
+  <rect x="50" y="690" width="840" height="8" rx="4" ry="4" fill="#e0e0e0"/>
+  <text x="60" y="715" style="font:11px sans-serif; fill:#555;">图例：</text>
+  <rect x="100" y="706" width="18" height="12" fill="#2196F3" opacity="0.3" stroke="#2196F3" stroke-width="1"/>
+  <text x="123" y="717" style="font:11px sans-serif; fill:#555;">表示层</text>
+  <rect x="190" y="706" width="18" height="12" fill="#FF9800" opacity="0.3" stroke="#FF9800" stroke-width="1"/>
+  <text x="213" y="717" style="font:11px sans-serif; fill:#555;">业务层</text>
+  <rect x="280" y="706" width="18" height="12" fill="#4CAF50" opacity="0.3" stroke="#4CAF50" stroke-width="1"/>
+  <text x="303" y="717" style="font:11px sans-serif; fill:#555;">引擎层</text>
+  <rect x="370" y="706" width="18" height="12" fill="#E91E63" opacity="0.3" stroke="#E91E63" stroke-width="1"/>
+  <text x="393" y="717" style="font:11px sans-serif; fill:#555;">数据层</text>
+
+  <!-- 左右箭头：数据流向 -->
+  <path d="M 820 300 C 860 300, 860 440, 820 440" stroke="#9C27B0" stroke-width="1.5" fill="none" stroke-dasharray="5,3" marker-end="url(#arrowhead)"/>
+  <text x="865" y="370" style="font:10px sans-serif; fill:#7b1fa2;" transform="rotate(90 865 370)">API 调用</text>
+
+</svg>

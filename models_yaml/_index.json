@@ -1,0 +1,802 @@
+{
+  "total": 68,
+  "base_model": "yolov8/yolo11",
+  "categories": [
+    "base",
+    "attention",
+    "head",
+    "loss"
+  ],
+  "models": [
+    {
+      "name": "yolov8n",
+      "display_name": "YOLOv8-N: 官方基础模型",
+      "filename": "yolov8n.yaml",
+      "category": "base",
+      "description": "YOLOv8 N 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolov8",
+        "n"
+      ]
+    },
+    {
+      "name": "yolov8s",
+      "display_name": "YOLOv8-S: 官方基础模型",
+      "filename": "yolov8s.yaml",
+      "category": "base",
+      "description": "YOLOv8 S 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolov8",
+        "s"
+      ]
+    },
+    {
+      "name": "yolov8m",
+      "display_name": "YOLOv8-M: 官方基础模型",
+      "filename": "yolov8m.yaml",
+      "category": "base",
+      "description": "YOLOv8 M 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolov8",
+        "m"
+      ]
+    },
+    {
+      "name": "yolov8l",
+      "display_name": "YOLOv8-L: 官方基础模型",
+      "filename": "yolov8l.yaml",
+      "category": "base",
+      "description": "YOLOv8 L 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolov8",
+        "l"
+      ]
+    },
+    {
+      "name": "yolov8x",
+      "display_name": "YOLOv8-X: 官方基础模型",
+      "filename": "yolov8x.yaml",
+      "category": "base",
+      "description": "YOLOv8 X 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolov8",
+        "x"
+      ]
+    },
+    {
+      "name": "yolo11n",
+      "display_name": "YOLO11-N: 官方基础模型",
+      "filename": "yolo11n.yaml",
+      "category": "base",
+      "description": "YOLO11 N 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolo11",
+        "n"
+      ]
+    },
+    {
+      "name": "yolo11s",
+      "display_name": "YOLO11-S: 官方基础模型",
+      "filename": "yolo11s.yaml",
+      "category": "base",
+      "description": "YOLO11 S 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolo11",
+        "s"
+      ]
+    },
+    {
+      "name": "yolo11m",
+      "display_name": "YOLO11-M: 官方基础模型",
+      "filename": "yolo11m.yaml",
+      "category": "base",
+      "description": "YOLO11 M 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolo11",
+        "m"
+      ]
+    },
+    {
+      "name": "yolo11l",
+      "display_name": "YOLO11-L: 官方基础模型",
+      "filename": "yolo11l.yaml",
+      "category": "base",
+      "description": "YOLO11 L 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolo11",
+        "l"
+      ]
+    },
+    {
+      "name": "yolo11x",
+      "display_name": "YOLO11-X: 官方基础模型",
+      "filename": "yolo11x.yaml",
+      "category": "base",
+      "description": "YOLO11 X 尺度官方基础检测模型",
+      "paper": "Ultralytics",
+      "tags": [
+        "base",
+        "yolo11",
+        "x"
+      ]
+    },
+    {
+      "name": "yolov8l-eca",
+      "display_name": "YOLOV8L+ECA",
+      "filename": "yolov8l-eca.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + ECA-Net",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-se",
+      "display_name": "YOLOV8L+SE",
+      "filename": "yolov8l-se.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + SENet",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8m-eca",
+      "display_name": "YOLOV8M+ECA",
+      "filename": "yolov8m-eca.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + ECA-Net",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-se",
+      "display_name": "YOLOV8M+SE",
+      "filename": "yolov8m-se.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + SENet",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8n-eca",
+      "display_name": "YOLOV8N+ECA",
+      "filename": "yolov8n-eca.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + ECA-Net",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-se",
+      "display_name": "YOLOV8N+SE",
+      "filename": "yolov8n-se.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + SENet",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-eca",
+      "display_name": "YOLOV8S+ECA",
+      "filename": "yolov8s-eca.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + ECA-Net",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-se",
+      "display_name": "YOLOV8S+SE",
+      "filename": "yolov8s-se.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + SENet",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8x-eca",
+      "display_name": "YOLOV8X+ECA",
+      "filename": "yolov8x-eca.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + ECA-Net",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-se",
+      "display_name": "YOLOV8X+SE",
+      "filename": "yolov8x-se.yaml",
+      "category": "attention",
+      "description": "YOLOv8 + SENet",
+      "paper": "",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8l-lion",
+      "display_name": "YOLOV8L+LION",
+      "filename": "yolov8l-lion.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Lion优化器",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-small-head",
+      "display_name": "YOLOV8L+SMALL-HEAD",
+      "filename": "yolov8l-small-head.yaml",
+      "category": "head",
+      "description": "YOLOv8 + 轻量检测头",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-wise-iou",
+      "display_name": "YOLOV8L+WISE-IOU",
+      "filename": "yolov8l-wise-iou.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Wise-IoU",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8m-lion",
+      "display_name": "YOLOV8M+LION",
+      "filename": "yolov8m-lion.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Lion优化器",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-small-head",
+      "display_name": "YOLOV8M+SMALL-HEAD",
+      "filename": "yolov8m-small-head.yaml",
+      "category": "head",
+      "description": "YOLOv8 + 轻量检测头",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-wise-iou",
+      "display_name": "YOLOV8M+WISE-IOU",
+      "filename": "yolov8m-wise-iou.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Wise-IoU",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8n-lion",
+      "display_name": "YOLOV8N+LION",
+      "filename": "yolov8n-lion.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Lion优化器",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-small-head",
+      "display_name": "YOLOV8N+SMALL-HEAD",
+      "filename": "yolov8n-small-head.yaml",
+      "category": "head",
+      "description": "YOLOv8 + 轻量检测头",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-wise-iou",
+      "display_name": "YOLOV8N+WISE-IOU",
+      "filename": "yolov8n-wise-iou.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Wise-IoU",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-lion",
+      "display_name": "YOLOV8S+LION",
+      "filename": "yolov8s-lion.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Lion优化器",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-small-head",
+      "display_name": "YOLOV8S+SMALL-HEAD",
+      "filename": "yolov8s-small-head.yaml",
+      "category": "head",
+      "description": "YOLOv8 + 轻量检测头",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-wise-iou",
+      "display_name": "YOLOV8S+WISE-IOU",
+      "filename": "yolov8s-wise-iou.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Wise-IoU",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8x-lion",
+      "display_name": "YOLOV8X+LION",
+      "filename": "yolov8x-lion.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Lion优化器",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-small-head",
+      "display_name": "YOLOV8X+SMALL-HEAD",
+      "filename": "yolov8x-small-head.yaml",
+      "category": "head",
+      "description": "YOLOv8 + 轻量检测头",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-wise-iou",
+      "display_name": "YOLOV8X+WISE-IOU",
+      "filename": "yolov8x-wise-iou.yaml",
+      "category": "head",
+      "description": "YOLOv8 + Wise-IoU",
+      "paper": "",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8l-alpha-iou",
+      "display_name": "YOLOV8L+ALPHA-IOU",
+      "filename": "yolov8l-alpha-iou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Alpha-IoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-eiou",
+      "display_name": "YOLOV8L+EIOU",
+      "filename": "yolov8l-eiou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + EIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-focal-loss",
+      "display_name": "YOLOV8L+FOCAL-LOSS",
+      "filename": "yolov8l-focal-loss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Focal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-siou",
+      "display_name": "YOLOV8L+SIOU",
+      "filename": "yolov8l-siou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-slideloss",
+      "display_name": "YOLOV8L+SLIDELOSS",
+      "filename": "yolov8l-slideloss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SlideLoss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8l-varifocal",
+      "display_name": "YOLOV8L+VARIFOCAL",
+      "filename": "yolov8l-varifocal.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Varifocal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8m-alpha-iou",
+      "display_name": "YOLOV8M+ALPHA-IOU",
+      "filename": "yolov8m-alpha-iou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Alpha-IoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-eiou",
+      "display_name": "YOLOV8M+EIOU",
+      "filename": "yolov8m-eiou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + EIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-focal-loss",
+      "display_name": "YOLOV8M+FOCAL-LOSS",
+      "filename": "yolov8m-focal-loss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Focal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-siou",
+      "display_name": "YOLOV8M+SIOU",
+      "filename": "yolov8m-siou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-slideloss",
+      "display_name": "YOLOV8M+SLIDELOSS",
+      "filename": "yolov8m-slideloss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SlideLoss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8m-varifocal",
+      "display_name": "YOLOV8M+VARIFOCAL",
+      "filename": "yolov8m-varifocal.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Varifocal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8n-alpha-iou",
+      "display_name": "YOLOV8N+ALPHA-IOU",
+      "filename": "yolov8n-alpha-iou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Alpha-IoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-eiou",
+      "display_name": "YOLOV8N+EIOU",
+      "filename": "yolov8n-eiou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + EIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-focal-loss",
+      "display_name": "YOLOV8N+FOCAL-LOSS",
+      "filename": "yolov8n-focal-loss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Focal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-siou",
+      "display_name": "YOLOV8N+SIOU",
+      "filename": "yolov8n-siou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-slideloss",
+      "display_name": "YOLOV8N+SLIDELOSS",
+      "filename": "yolov8n-slideloss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SlideLoss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-varifocal",
+      "display_name": "YOLOV8N+VARIFOCAL",
+      "filename": "yolov8n-varifocal.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Varifocal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-alpha-iou",
+      "display_name": "YOLOV8S+ALPHA-IOU",
+      "filename": "yolov8s-alpha-iou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Alpha-IoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-eiou",
+      "display_name": "YOLOV8S+EIOU",
+      "filename": "yolov8s-eiou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + EIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-focal-loss",
+      "display_name": "YOLOV8S+FOCAL-LOSS",
+      "filename": "yolov8s-focal-loss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Focal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-siou",
+      "display_name": "YOLOV8S+SIOU",
+      "filename": "yolov8s-siou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-slideloss",
+      "display_name": "YOLOV8S+SLIDELOSS",
+      "filename": "yolov8s-slideloss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SlideLoss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8s-varifocal",
+      "display_name": "YOLOV8S+VARIFOCAL",
+      "filename": "yolov8s-varifocal.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Varifocal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8x-alpha-iou",
+      "display_name": "YOLOV8X+ALPHA-IOU",
+      "filename": "yolov8x-alpha-iou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Alpha-IoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-eiou",
+      "display_name": "YOLOV8X+EIOU",
+      "filename": "yolov8x-eiou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + EIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-focal-loss",
+      "display_name": "YOLOV8X+FOCAL-LOSS",
+      "filename": "yolov8x-focal-loss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Focal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-siou",
+      "display_name": "YOLOV8X+SIOU",
+      "filename": "yolov8x-siou.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SIoU",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-slideloss",
+      "display_name": "YOLOV8X+SLIDELOSS",
+      "filename": "yolov8x-slideloss.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + SlideLoss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8x-varifocal",
+      "display_name": "YOLOV8X+VARIFOCAL",
+      "filename": "yolov8x-varifocal.yaml",
+      "category": "loss",
+      "description": "YOLOv8 + Varifocal Loss",
+      "paper": "",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    }
+  ]
+}

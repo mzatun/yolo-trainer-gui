@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820">
+  <defs>
+    <style>
+      .title { font: bold 22px sans-serif; text-anchor: middle; fill: #1a1a2e; }
+      .subtitle { font: 14px sans-serif; text-anchor: middle; fill: #555; }
+      .step-text { font: 13px sans-serif; fill: #1a1a2e; }
+      .box-label { font: bold 12px sans-serif; text-anchor: middle; fill: #1a1a2e; }
+      .box-desc { font: 10px sans-serif; text-anchor: middle; fill: #444; }
+      .decision { font: 12px sans-serif; text-anchor: middle; fill: #333; }
+      .arrow { stroke: #4a6fa5; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+      .arrow-label { font: 10px sans-serif; fill: #4a6fa5; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4a6fa5" />
+    </marker>
+    <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4CAF50" />
+    </marker>
+    <marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#f44336" />
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="450" y="40" class="title">YOLO 可视化训练工具 — 环境检测流程图</text>
+  <text x="450" y="62" class="subtitle">自动检测模式 + 手动填写模式</text>
+
+  <!-- 开始 -->
+  <ellipse cx="450" cy="100" rx="60" ry="28" fill="#4CAF50" opacity="0.9" filter="url(#shadow)"/>
+  <text x="450" y="105" style="font:bold 13px sans-serif; text-anchor:middle; fill:white;">开始</text>
+
+  <!-- 步骤1：选择模式 -->
+  <rect x="320" y="148" width="260" height="50" rx="10" ry="10" fill="#e3f2fd" stroke="#1976D2" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="172" class="box-label">步骤1：选择检测模式</text>
+  <text x="450" y="188" class="box-desc">自动检测 / 手动填写</text>
+
+  <!-- 箭头：开始 → 步骤1 -->
+  <path d="M 450 128 L 450 148" class="arrow"/>
+
+  <!-- 分支：自动检测 vs 手动填写 -->
+  <path d="M 450 198 L 450 228 L 260 228 L 260 258" class="arrow"/>
+  <text x="370" y="218" class="arrow-label">自动检测</text>
+  <path d="M 450 198 L 450 228 L 640 228 L 640 258" class="arrow"/>
+  <text x="530" y="218" class="arrow-label">手动填写</text>
+
+  <!-- ===== 左侧分支：自动检测 ===== -->
+  <rect x="120" y="258" width="280" height="90" rx="10" ry="10" fill="#e8f5e9" stroke="#388E3C" stroke-width="2" filter="url(#shadow)"/>
+  <text x="260" y="282" class="box-label">🔍 自动环境检测</text>
+  <text x="140" y="302" style="font:11px sans-serif; fill:#333;">① nvidia-smi 检测 NVIDIA GPU</text>
+  <text x="140" y="320" style="font:11px sans-serif; fill:#333;">② torch.cuda 验证 CUDA 可用性</text>
+  <text x="140" y="338" style="font:11px sans-serif; fill:#333;">③ pynvml 获取显存/利用率</text>
+
+  <!-- 检测详情 -->
+  <rect x="130" y="358" width="260" height="75" rx="8" ry="8" fill="#c8e6c9" stroke="#388E3C" stroke-width="1.5"/>
+  <text x="140" y="378" style="font:11px sans-serif; fill:#1b5e20;">  CPU：型号 / 核心数 / 频率</text>
+  <text x="140" y="396" style="font:11px sans-serif; fill:#1b5e20;">  RAM：总容量 / 可用容量</text>
+  <text x="140" y="414" style="font:11px sans-serif; fill:#1b5e20;">  磁盘：可用空间 / 路径</text>
+  <text x="140" y="425" style="font:11px sans-serif; fill:#1b5e20;">  软件：PyTorch / CUDA / ultralytics 版本</text>
+
+  <!-- 箭头：自动检测 → 评估 -->
+  <path d="M 260 445 L 260 475 L 370 475 L 370 498" class="arrow"/>
+
+  <!-- ===== 右侧分支：手动填写 ===== -->
+  <rect x="560" y="258" width="280" height="90" rx="10" ry="10" fill="#fff3e0" stroke="#F57C00" stroke-width="2" filter="url(#shadow)"/>
+  <text x="700" y="282" class="box-label">✏️ 手动填写环境参数</text>
+  <text x="575" y="302" style="font:11px sans-serif; fill:#e65100;">  ▪ GPU 型号 / 显存大小</text>
+  <text x="575" y="320" style="font:11px sans-serif; fill:#e65100;">  ▪ CPU 型号 / 核心数</text>
+  <text x="575" y="338" style="font:11px sans-serif; fill:#e65100;">  ▪ 内存容量 / 磁盘可用空间</text>
+
+  <!-- 模板选择 -->
+  <rect x="570" y="358" width="260" height="45" rx="8" ry="8" fill="#ffe0b2" stroke="#F57C00" stroke-width="1.5"/>
+  <text x="585" y="378" style="font:11px sans-serif; fill:#e65100;">  预设模板：</text>
+  <text x="585" y="394" style="font:11px sans-serif; fill:#e65100;">  高性能工作站 / 主流台式机 / 笔记本 ...</text>
+
+  <!-- 箭头：手动填写 → 评估 -->
+  <path d="M 700 445 L 700 475 L 590 475 L 590 498" class="arrow"/>
+
+  <!-- ===== 合并：环境评估 ===== -->
+  <rect x="300" y="498" width="300" height="55" rx="10" ry="10" fill="#fce4ec" stroke="#E91E63" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="522" class="box-label">📊 环境评估与分级</text>
+  <text x="450" y="542" style="font:12px sans-serif; text-anchor:middle; fill:#880e4f;">EnvGrade：优秀 / 良好 / 可用 / 勉强 / 不足</text>
+
+  <!-- 箭头：评估 → 参数推荐 -->
+  <path d="M 450 553 L 450 575" class="arrow"/>
+
+  <!-- ===== 参数推荐 ===== -->
+  <rect x="240" y="575" width="420" height="70" rx="10" ry="10" fill="#e8eaf6" stroke="#3f51b5" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="599" class="box-label">🎯 智能参数推荐 (ParamRecommender)</text>
+  <text x="260" y="619" style="font:11px sans-serif; fill:#1a237e;">  • batch_size：根据显存映射表推荐</text>
+  <text x="260" y="637" style="font:11px sans-serif; fill:#1a237e;">  • img_size：默认 640（显存不足时降为 416）</text>
+
+  <!-- 详细参数 -->
+  <rect x="250" y="655" width="400" height="50" rx="8" ry="8" fill="#c5cae9" stroke="#3f51b5" stroke-width="1.5"/>
+  <text x="265" y="675" style="font:11px sans-serif; fill:#1a237e;">  • workers：根据 CPU 核心数推荐（max 8）</text>
+  <text x="265" y="693" style="font:11px sans-serif; fill:#1a237e;">  • AMP：显存 ≥ 6GB 开启，否则关闭</text>
+
+  <!-- 箭头：参数推荐 → 模型推荐 -->
+  <path d="M 450 710 L 450 732" class="arrow"/>
+
+  <!-- ===== 推荐模型尺度 ===== -->
+  <rect x="280" y="732" width="340" height="48" rx="10" ry="10" fill="#e0f2f1" stroke="#00897b" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="756" class="box-label">📦 推荐可用模型尺度</text>
+  <text x="450" y="774" style="font:12px sans-serif; text-anchor:middle; fill:#004d40;">nano → small → medium → large → xlarge</text>
+
+  <!-- 箭头：模型推荐 → 保存方案 -->
+  <path d="M 450 782 L 450 804" class="arrow"/>
+
+  <!-- ===== 保存方案 ===== -->
+  <rect x="290" y="804" width="320" height="44" rx="10" ry="10" fill="#fff9c4" stroke="#f9a825" stroke-width="2" filter="url(#shadow)"/>
+  <text x="450" y="828" class="box-label">💾 保存环境方案</text>
+  <text x="450" y="844" style="font:11px sans-serif; text-anchor:middle; fill:#f57f17;">写入 SQLite / 导出 JSON / 设为默认</text>
+
+  <!-- 结束 -->
+  <ellipse cx="450" cy="880" rx="60" ry="28" fill="#4CAF50" opacity="0.9" filter="url(#shadow)"/>
+  <text x="450" y="885" style="font:bold 13px sans-serif; text-anchor:middle; fill:white;">完成</text>
+
+  <!-- 箭头：保存 → 结束 -->
+  <path d="M 450 852 L 450 868" class="arrow"/>
+
+  <!-- 右侧：VRAM映射表 -->
+  <rect x="680" y="500" width="210" height="220" rx="10" ry="10" fill="#f3e5f5" stroke="#7b1fa2" stroke-width="2" filter="url(#shadow)"/>
+  <text x="785" y="525" style="font:bold 13px sans-serif; text-anchor:middle; fill:#4a148c;">VRAM → 参数映射表</text>
+  <line x1="690" y1="535" x2="870" y2="535" stroke="#7b1fa2" stroke-width="1"/>
+
+  <text x="695" y="558" style="font:11px sans-serif; fill:#333;">  显存 ≥ 24GB → batch=64</text>
+  <text x="695" y="576" style="font:11px sans-serif; fill:#333;">  显存 ≥ 16GB → batch=32</text>
+  <text x="695" y="594" style="font:11px sans-serif; fill:#333;">  显存 ≥ 12GB → batch=24</text>
+  <text x="695" y="612" style="font:11px sans-serif; fill:#333;">  显存 ≥ 8GB  → batch=16</text>
+  <text x="695" y="630" style="font:11px sans-serif; fill:#333;">  显存 ≥ 6GB  → batch=8</text>
+  <text x="695" y="648" style="font:11px sans-serif; fill:#333;">  显存 ≥ 4GB  → batch=4</text>
+  <text x="695" y="666" style="font:11px sans-serif; fill:#333;">  显存 ≥ 2GB  → batch=2</text>
+  <text x="695" y="684" style="font:11px sans-serif; fill:#333;">  显存 ＜ 2GB  → CPU模式</text>
+
+  <line x1="690" y1="694" x2="870" y2="694" stroke="#7b1fa2" stroke-width="0.5" stroke-dasharray="3,2"/>
+  <text x="695" y="714" style="font:10px sans-serif; fill:#666;">  推荐尺度：</text>
+  <text x="695" y="730" style="font:10px sans-serif; fill:#666;">  24GB → n/s/m/l/x</text>
+  <text x="695" y="746" style="font:10px sans-serif; fill:#666;">  8GB  → n/s/m</text>
+  <text x="695" y="762" style="font:10px sans-serif; fill:#666;">  4GB  → n only</text>
+
+  <!-- 连接线：映射表 → 参数推荐 -->
+  <path d="M 680 610 C 660 610, 650 620, 640 630" stroke="#7b1fa2" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowhead)"/>
+  <text x="645" y="618" style="font:9px sans-serif; fill:#7b1fa2;">查询</text>
+
+</svg>

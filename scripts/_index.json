@@ -1,0 +1,3134 @@
+{
+  "total": 260,
+  "base_model": "yolov8",
+  "categories": [
+    "attention",
+    "backbone",
+    "neck",
+    "head",
+    "transformer",
+    "loss"
+  ],
+  "models": [
+    {
+      "name": "yolov8n-biformer",
+      "display_name": "YOLOv8n+BiFormer: 双层路由注意力，动态稀疏注意力",
+      "filename": "yolov8n-biformer.yaml",
+      "category": "attention",
+      "description": "BiFormer: 双层路由注意力，动态稀疏注意力",
+      "paper": "BiFormer (CVPR 2023)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-cbam",
+      "display_name": "YOLOv8n+CBAM: 通道+空间混合注意力机制",
+      "filename": "yolov8n-cbam.yaml",
+      "category": "attention",
+      "description": "CBAM: 通道+空间混合注意力机制",
+      "paper": "CBAM (ECCV 2018)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-se",
+      "display_name": "YOLOv8n+SENet: Squeeze-and-Excitation 通道注意力",
+      "filename": "yolov8n-se.yaml",
+      "category": "attention",
+      "description": "SENet: Squeeze-and-Excitation 通道注意力",
+      "paper": "SENet (CVPR 2018)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-eca",
+      "display_name": "YOLOv8n+ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "filename": "yolov8n-eca.yaml",
+      "category": "attention",
+      "description": "ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "paper": "ECA-Net (CVPR 2020)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-ca",
+      "display_name": "YOLOv8n+Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "filename": "yolov8n-ca.yaml",
+      "category": "attention",
+      "description": "Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "paper": "Coordinate Attention (CVPR 2021)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-simam",
+      "display_name": "YOLOv8n+SimAM: 无参数注意力，基于神经科学能量函数",
+      "filename": "yolov8n-simam.yaml",
+      "category": "attention",
+      "description": "SimAM: 无参数注意力，基于神经科学能量函数",
+      "paper": "SimAM (ICML 2021)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-gam",
+      "display_name": "YOLOv8n+GAM: 全局注意力机制，通道+空间信息融合",
+      "filename": "yolov8n-gam.yaml",
+      "category": "attention",
+      "description": "GAM: 全局注意力机制，通道+空间信息融合",
+      "paper": "Global Attention Mechanism (2021)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-sa",
+      "display_name": "YOLOv8n+Shuffle Attention: 通道分组+注意力混洗",
+      "filename": "yolov8n-sa.yaml",
+      "category": "attention",
+      "description": "Shuffle Attention: 通道分组+注意力混洗",
+      "paper": "SA-Net (2021)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-nam",
+      "display_name": "YOLOv8n+NAM: 归一化注意力模块",
+      "filename": "yolov8n-nam.yaml",
+      "category": "attention",
+      "description": "NAM: 归一化注意力模块",
+      "paper": "Normalization-based Attention Module (2021)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-sk",
+      "display_name": "YOLOv8n+SKNet: 选择性核网络，多尺度动态卷积",
+      "filename": "yolov8n-sk.yaml",
+      "category": "attention",
+      "description": "SKNet: 选择性核网络，多尺度动态卷积",
+      "paper": "SKNet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-danet",
+      "display_name": "YOLOv8n+DANet: 双注意力网络，位置+通道自注意力",
+      "filename": "yolov8n-danet.yaml",
+      "category": "attention",
+      "description": "DANet: 双注意力网络，位置+通道自注意力",
+      "paper": "DANet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-triplet",
+      "display_name": "YOLOv8n+Triplet Attention: 三支交叉维度注意力",
+      "filename": "yolov8n-triplet.yaml",
+      "category": "attention",
+      "description": "Triplet Attention: 三支交叉维度注意力",
+      "paper": "Triplet Attention (2020)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-bam",
+      "display_name": "YOLOv8n+BAM: 瓶颈注意力模块",
+      "filename": "yolov8n-bam.yaml",
+      "category": "attention",
+      "description": "BAM: 瓶颈注意力模块",
+      "paper": "BAM (BMVC 2018)",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-cbam-c2f",
+      "display_name": "YOLOv8n+C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "filename": "yolov8n-cbam-c2f.yaml",
+      "category": "attention",
+      "description": "C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "paper": "CBAM (ECCV 2018) + C2f",
+      "tags": [
+        "attention",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-biformer",
+      "display_name": "YOLOv8s+BiFormer: 双层路由注意力，动态稀疏注意力",
+      "filename": "yolov8s-biformer.yaml",
+      "category": "attention",
+      "description": "BiFormer: 双层路由注意力，动态稀疏注意力",
+      "paper": "BiFormer (CVPR 2023)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-biformer",
+      "display_name": "YOLOv8m+BiFormer: 双层路由注意力，动态稀疏注意力",
+      "filename": "yolov8m-biformer.yaml",
+      "category": "attention",
+      "description": "BiFormer: 双层路由注意力，动态稀疏注意力",
+      "paper": "BiFormer (CVPR 2023)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-biformer",
+      "display_name": "YOLOv8l+BiFormer: 双层路由注意力，动态稀疏注意力",
+      "filename": "yolov8l-biformer.yaml",
+      "category": "attention",
+      "description": "BiFormer: 双层路由注意力，动态稀疏注意力",
+      "paper": "BiFormer (CVPR 2023)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-biformer",
+      "display_name": "YOLOv8x+BiFormer: 双层路由注意力，动态稀疏注意力",
+      "filename": "yolov8x-biformer.yaml",
+      "category": "attention",
+      "description": "BiFormer: 双层路由注意力，动态稀疏注意力",
+      "paper": "BiFormer (CVPR 2023)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-cbam",
+      "display_name": "YOLOv8s+CBAM: 通道+空间混合注意力机制",
+      "filename": "yolov8s-cbam.yaml",
+      "category": "attention",
+      "description": "CBAM: 通道+空间混合注意力机制",
+      "paper": "CBAM (ECCV 2018)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-cbam",
+      "display_name": "YOLOv8m+CBAM: 通道+空间混合注意力机制",
+      "filename": "yolov8m-cbam.yaml",
+      "category": "attention",
+      "description": "CBAM: 通道+空间混合注意力机制",
+      "paper": "CBAM (ECCV 2018)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-cbam",
+      "display_name": "YOLOv8l+CBAM: 通道+空间混合注意力机制",
+      "filename": "yolov8l-cbam.yaml",
+      "category": "attention",
+      "description": "CBAM: 通道+空间混合注意力机制",
+      "paper": "CBAM (ECCV 2018)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-cbam",
+      "display_name": "YOLOv8x+CBAM: 通道+空间混合注意力机制",
+      "filename": "yolov8x-cbam.yaml",
+      "category": "attention",
+      "description": "CBAM: 通道+空间混合注意力机制",
+      "paper": "CBAM (ECCV 2018)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-se",
+      "display_name": "YOLOv8s+SENet: Squeeze-and-Excitation 通道注意力",
+      "filename": "yolov8s-se.yaml",
+      "category": "attention",
+      "description": "SENet: Squeeze-and-Excitation 通道注意力",
+      "paper": "SENet (CVPR 2018)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-se",
+      "display_name": "YOLOv8m+SENet: Squeeze-and-Excitation 通道注意力",
+      "filename": "yolov8m-se.yaml",
+      "category": "attention",
+      "description": "SENet: Squeeze-and-Excitation 通道注意力",
+      "paper": "SENet (CVPR 2018)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-se",
+      "display_name": "YOLOv8l+SENet: Squeeze-and-Excitation 通道注意力",
+      "filename": "yolov8l-se.yaml",
+      "category": "attention",
+      "description": "SENet: Squeeze-and-Excitation 通道注意力",
+      "paper": "SENet (CVPR 2018)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-se",
+      "display_name": "YOLOv8x+SENet: Squeeze-and-Excitation 通道注意力",
+      "filename": "yolov8x-se.yaml",
+      "category": "attention",
+      "description": "SENet: Squeeze-and-Excitation 通道注意力",
+      "paper": "SENet (CVPR 2018)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-eca",
+      "display_name": "YOLOv8s+ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "filename": "yolov8s-eca.yaml",
+      "category": "attention",
+      "description": "ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "paper": "ECA-Net (CVPR 2020)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-eca",
+      "display_name": "YOLOv8m+ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "filename": "yolov8m-eca.yaml",
+      "category": "attention",
+      "description": "ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "paper": "ECA-Net (CVPR 2020)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-eca",
+      "display_name": "YOLOv8l+ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "filename": "yolov8l-eca.yaml",
+      "category": "attention",
+      "description": "ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "paper": "ECA-Net (CVPR 2020)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-eca",
+      "display_name": "YOLOv8x+ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "filename": "yolov8x-eca.yaml",
+      "category": "attention",
+      "description": "ECA-Net: 高效通道注意力，1D卷积替代FC",
+      "paper": "ECA-Net (CVPR 2020)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-ca",
+      "display_name": "YOLOv8s+Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "filename": "yolov8s-ca.yaml",
+      "category": "attention",
+      "description": "Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "paper": "Coordinate Attention (CVPR 2021)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-ca",
+      "display_name": "YOLOv8m+Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "filename": "yolov8m-ca.yaml",
+      "category": "attention",
+      "description": "Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "paper": "Coordinate Attention (CVPR 2021)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-ca",
+      "display_name": "YOLOv8l+Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "filename": "yolov8l-ca.yaml",
+      "category": "attention",
+      "description": "Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "paper": "Coordinate Attention (CVPR 2021)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-ca",
+      "display_name": "YOLOv8x+Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "filename": "yolov8x-ca.yaml",
+      "category": "attention",
+      "description": "Coordinate Attention: 坐标注意力，嵌入位置信息",
+      "paper": "Coordinate Attention (CVPR 2021)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-simam",
+      "display_name": "YOLOv8s+SimAM: 无参数注意力，基于神经科学能量函数",
+      "filename": "yolov8s-simam.yaml",
+      "category": "attention",
+      "description": "SimAM: 无参数注意力，基于神经科学能量函数",
+      "paper": "SimAM (ICML 2021)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-simam",
+      "display_name": "YOLOv8m+SimAM: 无参数注意力，基于神经科学能量函数",
+      "filename": "yolov8m-simam.yaml",
+      "category": "attention",
+      "description": "SimAM: 无参数注意力，基于神经科学能量函数",
+      "paper": "SimAM (ICML 2021)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-simam",
+      "display_name": "YOLOv8l+SimAM: 无参数注意力，基于神经科学能量函数",
+      "filename": "yolov8l-simam.yaml",
+      "category": "attention",
+      "description": "SimAM: 无参数注意力，基于神经科学能量函数",
+      "paper": "SimAM (ICML 2021)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-simam",
+      "display_name": "YOLOv8x+SimAM: 无参数注意力，基于神经科学能量函数",
+      "filename": "yolov8x-simam.yaml",
+      "category": "attention",
+      "description": "SimAM: 无参数注意力，基于神经科学能量函数",
+      "paper": "SimAM (ICML 2021)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-gam",
+      "display_name": "YOLOv8s+GAM: 全局注意力机制，通道+空间信息融合",
+      "filename": "yolov8s-gam.yaml",
+      "category": "attention",
+      "description": "GAM: 全局注意力机制，通道+空间信息融合",
+      "paper": "Global Attention Mechanism (2021)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-gam",
+      "display_name": "YOLOv8m+GAM: 全局注意力机制，通道+空间信息融合",
+      "filename": "yolov8m-gam.yaml",
+      "category": "attention",
+      "description": "GAM: 全局注意力机制，通道+空间信息融合",
+      "paper": "Global Attention Mechanism (2021)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-gam",
+      "display_name": "YOLOv8l+GAM: 全局注意力机制，通道+空间信息融合",
+      "filename": "yolov8l-gam.yaml",
+      "category": "attention",
+      "description": "GAM: 全局注意力机制，通道+空间信息融合",
+      "paper": "Global Attention Mechanism (2021)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-gam",
+      "display_name": "YOLOv8x+GAM: 全局注意力机制，通道+空间信息融合",
+      "filename": "yolov8x-gam.yaml",
+      "category": "attention",
+      "description": "GAM: 全局注意力机制，通道+空间信息融合",
+      "paper": "Global Attention Mechanism (2021)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-sa",
+      "display_name": "YOLOv8s+Shuffle Attention: 通道分组+注意力混洗",
+      "filename": "yolov8s-sa.yaml",
+      "category": "attention",
+      "description": "Shuffle Attention: 通道分组+注意力混洗",
+      "paper": "SA-Net (2021)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-sa",
+      "display_name": "YOLOv8m+Shuffle Attention: 通道分组+注意力混洗",
+      "filename": "yolov8m-sa.yaml",
+      "category": "attention",
+      "description": "Shuffle Attention: 通道分组+注意力混洗",
+      "paper": "SA-Net (2021)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-sa",
+      "display_name": "YOLOv8l+Shuffle Attention: 通道分组+注意力混洗",
+      "filename": "yolov8l-sa.yaml",
+      "category": "attention",
+      "description": "Shuffle Attention: 通道分组+注意力混洗",
+      "paper": "SA-Net (2021)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-sa",
+      "display_name": "YOLOv8x+Shuffle Attention: 通道分组+注意力混洗",
+      "filename": "yolov8x-sa.yaml",
+      "category": "attention",
+      "description": "Shuffle Attention: 通道分组+注意力混洗",
+      "paper": "SA-Net (2021)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-nam",
+      "display_name": "YOLOv8s+NAM: 归一化注意力模块",
+      "filename": "yolov8s-nam.yaml",
+      "category": "attention",
+      "description": "NAM: 归一化注意力模块",
+      "paper": "Normalization-based Attention Module (2021)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-nam",
+      "display_name": "YOLOv8m+NAM: 归一化注意力模块",
+      "filename": "yolov8m-nam.yaml",
+      "category": "attention",
+      "description": "NAM: 归一化注意力模块",
+      "paper": "Normalization-based Attention Module (2021)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-nam",
+      "display_name": "YOLOv8l+NAM: 归一化注意力模块",
+      "filename": "yolov8l-nam.yaml",
+      "category": "attention",
+      "description": "NAM: 归一化注意力模块",
+      "paper": "Normalization-based Attention Module (2021)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-nam",
+      "display_name": "YOLOv8x+NAM: 归一化注意力模块",
+      "filename": "yolov8x-nam.yaml",
+      "category": "attention",
+      "description": "NAM: 归一化注意力模块",
+      "paper": "Normalization-based Attention Module (2021)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-sk",
+      "display_name": "YOLOv8s+SKNet: 选择性核网络，多尺度动态卷积",
+      "filename": "yolov8s-sk.yaml",
+      "category": "attention",
+      "description": "SKNet: 选择性核网络，多尺度动态卷积",
+      "paper": "SKNet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-sk",
+      "display_name": "YOLOv8m+SKNet: 选择性核网络，多尺度动态卷积",
+      "filename": "yolov8m-sk.yaml",
+      "category": "attention",
+      "description": "SKNet: 选择性核网络，多尺度动态卷积",
+      "paper": "SKNet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-sk",
+      "display_name": "YOLOv8l+SKNet: 选择性核网络，多尺度动态卷积",
+      "filename": "yolov8l-sk.yaml",
+      "category": "attention",
+      "description": "SKNet: 选择性核网络，多尺度动态卷积",
+      "paper": "SKNet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-sk",
+      "display_name": "YOLOv8x+SKNet: 选择性核网络，多尺度动态卷积",
+      "filename": "yolov8x-sk.yaml",
+      "category": "attention",
+      "description": "SKNet: 选择性核网络，多尺度动态卷积",
+      "paper": "SKNet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-danet",
+      "display_name": "YOLOv8s+DANet: 双注意力网络，位置+通道自注意力",
+      "filename": "yolov8s-danet.yaml",
+      "category": "attention",
+      "description": "DANet: 双注意力网络，位置+通道自注意力",
+      "paper": "DANet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-danet",
+      "display_name": "YOLOv8m+DANet: 双注意力网络，位置+通道自注意力",
+      "filename": "yolov8m-danet.yaml",
+      "category": "attention",
+      "description": "DANet: 双注意力网络，位置+通道自注意力",
+      "paper": "DANet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-danet",
+      "display_name": "YOLOv8l+DANet: 双注意力网络，位置+通道自注意力",
+      "filename": "yolov8l-danet.yaml",
+      "category": "attention",
+      "description": "DANet: 双注意力网络，位置+通道自注意力",
+      "paper": "DANet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-danet",
+      "display_name": "YOLOv8x+DANet: 双注意力网络，位置+通道自注意力",
+      "filename": "yolov8x-danet.yaml",
+      "category": "attention",
+      "description": "DANet: 双注意力网络，位置+通道自注意力",
+      "paper": "DANet (CVPR 2019)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-triplet",
+      "display_name": "YOLOv8s+Triplet Attention: 三支交叉维度注意力",
+      "filename": "yolov8s-triplet.yaml",
+      "category": "attention",
+      "description": "Triplet Attention: 三支交叉维度注意力",
+      "paper": "Triplet Attention (2020)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-triplet",
+      "display_name": "YOLOv8m+Triplet Attention: 三支交叉维度注意力",
+      "filename": "yolov8m-triplet.yaml",
+      "category": "attention",
+      "description": "Triplet Attention: 三支交叉维度注意力",
+      "paper": "Triplet Attention (2020)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-triplet",
+      "display_name": "YOLOv8l+Triplet Attention: 三支交叉维度注意力",
+      "filename": "yolov8l-triplet.yaml",
+      "category": "attention",
+      "description": "Triplet Attention: 三支交叉维度注意力",
+      "paper": "Triplet Attention (2020)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-triplet",
+      "display_name": "YOLOv8x+Triplet Attention: 三支交叉维度注意力",
+      "filename": "yolov8x-triplet.yaml",
+      "category": "attention",
+      "description": "Triplet Attention: 三支交叉维度注意力",
+      "paper": "Triplet Attention (2020)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-bam",
+      "display_name": "YOLOv8s+BAM: 瓶颈注意力模块",
+      "filename": "yolov8s-bam.yaml",
+      "category": "attention",
+      "description": "BAM: 瓶颈注意力模块",
+      "paper": "BAM (BMVC 2018)",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-bam",
+      "display_name": "YOLOv8m+BAM: 瓶颈注意力模块",
+      "filename": "yolov8m-bam.yaml",
+      "category": "attention",
+      "description": "BAM: 瓶颈注意力模块",
+      "paper": "BAM (BMVC 2018)",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-bam",
+      "display_name": "YOLOv8l+BAM: 瓶颈注意力模块",
+      "filename": "yolov8l-bam.yaml",
+      "category": "attention",
+      "description": "BAM: 瓶颈注意力模块",
+      "paper": "BAM (BMVC 2018)",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-bam",
+      "display_name": "YOLOv8x+BAM: 瓶颈注意力模块",
+      "filename": "yolov8x-bam.yaml",
+      "category": "attention",
+      "description": "BAM: 瓶颈注意力模块",
+      "paper": "BAM (BMVC 2018)",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-cbam-c2f",
+      "display_name": "YOLOv8s+C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "filename": "yolov8s-cbam-c2f.yaml",
+      "category": "attention",
+      "description": "C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "paper": "CBAM (ECCV 2018) + C2f",
+      "tags": [
+        "attention",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-cbam-c2f",
+      "display_name": "YOLOv8m+C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "filename": "yolov8m-cbam-c2f.yaml",
+      "category": "attention",
+      "description": "C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "paper": "CBAM (ECCV 2018) + C2f",
+      "tags": [
+        "attention",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-cbam-c2f",
+      "display_name": "YOLOv8l+C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "filename": "yolov8l-cbam-c2f.yaml",
+      "category": "attention",
+      "description": "C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "paper": "CBAM (ECCV 2018) + C2f",
+      "tags": [
+        "attention",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-cbam-c2f",
+      "display_name": "YOLOv8x+C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "filename": "yolov8x-cbam-c2f.yaml",
+      "category": "attention",
+      "description": "C2f+CBAM: C2f模块内嵌CBAM注意力",
+      "paper": "CBAM (ECCV 2018) + C2f",
+      "tags": [
+        "attention",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8n-c2f-faster",
+      "display_name": "YOLOv8n+C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "filename": "yolov8n-c2f-faster.yaml",
+      "category": "backbone",
+      "description": "C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "paper": "FasterNet (CVPR 2023)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-ghost",
+      "display_name": "YOLOv8n+GhostNet: 使用Ghost卷积降低计算量",
+      "filename": "yolov8n-ghost.yaml",
+      "category": "backbone",
+      "description": "GhostNet: 使用Ghost卷积降低计算量",
+      "paper": "GhostNet (CVPR 2020)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-shufflenet",
+      "display_name": "YOLOv8n+ShuffleNetV2: 通道混洗轻量级网络",
+      "filename": "yolov8n-shufflenet.yaml",
+      "category": "backbone",
+      "description": "ShuffleNetV2: 通道混洗轻量级网络",
+      "paper": "ShuffleNetV2 (ECCV 2018)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-mobilenet",
+      "display_name": "YOLOv8n+MobileNetV3: 使用深度可分离卷积",
+      "filename": "yolov8n-mobilenet.yaml",
+      "category": "backbone",
+      "description": "MobileNetV3: 使用深度可分离卷积",
+      "paper": "MobileNetV3 (ICCV 2019)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-vanillanet",
+      "display_name": "YOLOv8n+VanillaNet: 极简架构，6层网络设计",
+      "filename": "yolov8n-vanillanet.yaml",
+      "category": "backbone",
+      "description": "VanillaNet: 极简架构，6层网络设计",
+      "paper": "VanillaNet (NeurIPS 2023)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-repvit",
+      "display_name": "YOLOv8n+RepViT: 重参数化视觉Transformer轻量版",
+      "filename": "yolov8n-repvit.yaml",
+      "category": "backbone",
+      "description": "RepViT: 重参数化视觉Transformer轻量版",
+      "paper": "RepViT (ICCV 2023)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-efficientnet",
+      "display_name": "YOLOv8n+EfficientNet-B0: 复合缩放轻量backbone",
+      "filename": "yolov8n-efficientnet.yaml",
+      "category": "backbone",
+      "description": "EfficientNet-B0: 复合缩放轻量backbone",
+      "paper": "EfficientNet (ICML 2019)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-starnet",
+      "display_name": "YOLOv8n+StarNet: 星形运算轻量网络",
+      "filename": "yolov8n-starnet.yaml",
+      "category": "backbone",
+      "description": "StarNet: 星形运算轻量网络",
+      "paper": "StarNet (2024)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-pkinet",
+      "display_name": "YOLOv8n+PKINet: 多分支多尺度轻量卷积",
+      "filename": "yolov8n-pkinet.yaml",
+      "category": "backbone",
+      "description": "PKINet: 多分支多尺度轻量卷积",
+      "paper": "PKINet (AAAI 2024)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-dbb",
+      "display_name": "YOLOv8n+Diverse Branch Block: 多分支重参数化",
+      "filename": "yolov8n-dbb.yaml",
+      "category": "backbone",
+      "description": "Diverse Branch Block: 多分支重参数化",
+      "paper": "DBB (CVPR 2021)",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-ghost-cbam",
+      "display_name": "YOLOv8n+GhostNet + CBAM: 轻量化+注意力组合",
+      "filename": "yolov8n-ghost-cbam.yaml",
+      "category": "backbone",
+      "description": "GhostNet + CBAM: 轻量化+注意力组合",
+      "paper": "GhostNet + CBAM",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-faster-afpn",
+      "display_name": "YOLOv8n+FasterNet + AFPN: 轻量骨干+先进Neck",
+      "filename": "yolov8n-faster-afpn.yaml",
+      "category": "backbone",
+      "description": "FasterNet + AFPN: 轻量骨干+先进Neck",
+      "paper": "FasterNet + AFPN",
+      "tags": [
+        "backbone",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-c2f-faster",
+      "display_name": "YOLOv8s+C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "filename": "yolov8s-c2f-faster.yaml",
+      "category": "backbone",
+      "description": "C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "paper": "FasterNet (CVPR 2023)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-c2f-faster",
+      "display_name": "YOLOv8m+C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "filename": "yolov8m-c2f-faster.yaml",
+      "category": "backbone",
+      "description": "C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "paper": "FasterNet (CVPR 2023)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-c2f-faster",
+      "display_name": "YOLOv8l+C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "filename": "yolov8l-c2f-faster.yaml",
+      "category": "backbone",
+      "description": "C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "paper": "FasterNet (CVPR 2023)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-c2f-faster",
+      "display_name": "YOLOv8x+C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "filename": "yolov8x-c2f-faster.yaml",
+      "category": "backbone",
+      "description": "C2f-Faster: 使用FasterNet的PConv替换C2f中部分卷积",
+      "paper": "FasterNet (CVPR 2023)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-ghost",
+      "display_name": "YOLOv8s+GhostNet: 使用Ghost卷积降低计算量",
+      "filename": "yolov8s-ghost.yaml",
+      "category": "backbone",
+      "description": "GhostNet: 使用Ghost卷积降低计算量",
+      "paper": "GhostNet (CVPR 2020)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-ghost",
+      "display_name": "YOLOv8m+GhostNet: 使用Ghost卷积降低计算量",
+      "filename": "yolov8m-ghost.yaml",
+      "category": "backbone",
+      "description": "GhostNet: 使用Ghost卷积降低计算量",
+      "paper": "GhostNet (CVPR 2020)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-ghost",
+      "display_name": "YOLOv8l+GhostNet: 使用Ghost卷积降低计算量",
+      "filename": "yolov8l-ghost.yaml",
+      "category": "backbone",
+      "description": "GhostNet: 使用Ghost卷积降低计算量",
+      "paper": "GhostNet (CVPR 2020)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-ghost",
+      "display_name": "YOLOv8x+GhostNet: 使用Ghost卷积降低计算量",
+      "filename": "yolov8x-ghost.yaml",
+      "category": "backbone",
+      "description": "GhostNet: 使用Ghost卷积降低计算量",
+      "paper": "GhostNet (CVPR 2020)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-shufflenet",
+      "display_name": "YOLOv8s+ShuffleNetV2: 通道混洗轻量级网络",
+      "filename": "yolov8s-shufflenet.yaml",
+      "category": "backbone",
+      "description": "ShuffleNetV2: 通道混洗轻量级网络",
+      "paper": "ShuffleNetV2 (ECCV 2018)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-shufflenet",
+      "display_name": "YOLOv8m+ShuffleNetV2: 通道混洗轻量级网络",
+      "filename": "yolov8m-shufflenet.yaml",
+      "category": "backbone",
+      "description": "ShuffleNetV2: 通道混洗轻量级网络",
+      "paper": "ShuffleNetV2 (ECCV 2018)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-shufflenet",
+      "display_name": "YOLOv8l+ShuffleNetV2: 通道混洗轻量级网络",
+      "filename": "yolov8l-shufflenet.yaml",
+      "category": "backbone",
+      "description": "ShuffleNetV2: 通道混洗轻量级网络",
+      "paper": "ShuffleNetV2 (ECCV 2018)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-shufflenet",
+      "display_name": "YOLOv8x+ShuffleNetV2: 通道混洗轻量级网络",
+      "filename": "yolov8x-shufflenet.yaml",
+      "category": "backbone",
+      "description": "ShuffleNetV2: 通道混洗轻量级网络",
+      "paper": "ShuffleNetV2 (ECCV 2018)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-mobilenet",
+      "display_name": "YOLOv8s+MobileNetV3: 使用深度可分离卷积",
+      "filename": "yolov8s-mobilenet.yaml",
+      "category": "backbone",
+      "description": "MobileNetV3: 使用深度可分离卷积",
+      "paper": "MobileNetV3 (ICCV 2019)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-mobilenet",
+      "display_name": "YOLOv8m+MobileNetV3: 使用深度可分离卷积",
+      "filename": "yolov8m-mobilenet.yaml",
+      "category": "backbone",
+      "description": "MobileNetV3: 使用深度可分离卷积",
+      "paper": "MobileNetV3 (ICCV 2019)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-mobilenet",
+      "display_name": "YOLOv8l+MobileNetV3: 使用深度可分离卷积",
+      "filename": "yolov8l-mobilenet.yaml",
+      "category": "backbone",
+      "description": "MobileNetV3: 使用深度可分离卷积",
+      "paper": "MobileNetV3 (ICCV 2019)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-mobilenet",
+      "display_name": "YOLOv8x+MobileNetV3: 使用深度可分离卷积",
+      "filename": "yolov8x-mobilenet.yaml",
+      "category": "backbone",
+      "description": "MobileNetV3: 使用深度可分离卷积",
+      "paper": "MobileNetV3 (ICCV 2019)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-vanillanet",
+      "display_name": "YOLOv8s+VanillaNet: 极简架构，6层网络设计",
+      "filename": "yolov8s-vanillanet.yaml",
+      "category": "backbone",
+      "description": "VanillaNet: 极简架构，6层网络设计",
+      "paper": "VanillaNet (NeurIPS 2023)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-vanillanet",
+      "display_name": "YOLOv8m+VanillaNet: 极简架构，6层网络设计",
+      "filename": "yolov8m-vanillanet.yaml",
+      "category": "backbone",
+      "description": "VanillaNet: 极简架构，6层网络设计",
+      "paper": "VanillaNet (NeurIPS 2023)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-vanillanet",
+      "display_name": "YOLOv8l+VanillaNet: 极简架构，6层网络设计",
+      "filename": "yolov8l-vanillanet.yaml",
+      "category": "backbone",
+      "description": "VanillaNet: 极简架构，6层网络设计",
+      "paper": "VanillaNet (NeurIPS 2023)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-vanillanet",
+      "display_name": "YOLOv8x+VanillaNet: 极简架构，6层网络设计",
+      "filename": "yolov8x-vanillanet.yaml",
+      "category": "backbone",
+      "description": "VanillaNet: 极简架构，6层网络设计",
+      "paper": "VanillaNet (NeurIPS 2023)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-repvit",
+      "display_name": "YOLOv8s+RepViT: 重参数化视觉Transformer轻量版",
+      "filename": "yolov8s-repvit.yaml",
+      "category": "backbone",
+      "description": "RepViT: 重参数化视觉Transformer轻量版",
+      "paper": "RepViT (ICCV 2023)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-repvit",
+      "display_name": "YOLOv8m+RepViT: 重参数化视觉Transformer轻量版",
+      "filename": "yolov8m-repvit.yaml",
+      "category": "backbone",
+      "description": "RepViT: 重参数化视觉Transformer轻量版",
+      "paper": "RepViT (ICCV 2023)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-repvit",
+      "display_name": "YOLOv8l+RepViT: 重参数化视觉Transformer轻量版",
+      "filename": "yolov8l-repvit.yaml",
+      "category": "backbone",
+      "description": "RepViT: 重参数化视觉Transformer轻量版",
+      "paper": "RepViT (ICCV 2023)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-repvit",
+      "display_name": "YOLOv8x+RepViT: 重参数化视觉Transformer轻量版",
+      "filename": "yolov8x-repvit.yaml",
+      "category": "backbone",
+      "description": "RepViT: 重参数化视觉Transformer轻量版",
+      "paper": "RepViT (ICCV 2023)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-efficientnet",
+      "display_name": "YOLOv8s+EfficientNet-B0: 复合缩放轻量backbone",
+      "filename": "yolov8s-efficientnet.yaml",
+      "category": "backbone",
+      "description": "EfficientNet-B0: 复合缩放轻量backbone",
+      "paper": "EfficientNet (ICML 2019)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-efficientnet",
+      "display_name": "YOLOv8m+EfficientNet-B0: 复合缩放轻量backbone",
+      "filename": "yolov8m-efficientnet.yaml",
+      "category": "backbone",
+      "description": "EfficientNet-B0: 复合缩放轻量backbone",
+      "paper": "EfficientNet (ICML 2019)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-efficientnet",
+      "display_name": "YOLOv8l+EfficientNet-B0: 复合缩放轻量backbone",
+      "filename": "yolov8l-efficientnet.yaml",
+      "category": "backbone",
+      "description": "EfficientNet-B0: 复合缩放轻量backbone",
+      "paper": "EfficientNet (ICML 2019)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-efficientnet",
+      "display_name": "YOLOv8x+EfficientNet-B0: 复合缩放轻量backbone",
+      "filename": "yolov8x-efficientnet.yaml",
+      "category": "backbone",
+      "description": "EfficientNet-B0: 复合缩放轻量backbone",
+      "paper": "EfficientNet (ICML 2019)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-starnet",
+      "display_name": "YOLOv8s+StarNet: 星形运算轻量网络",
+      "filename": "yolov8s-starnet.yaml",
+      "category": "backbone",
+      "description": "StarNet: 星形运算轻量网络",
+      "paper": "StarNet (2024)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-starnet",
+      "display_name": "YOLOv8m+StarNet: 星形运算轻量网络",
+      "filename": "yolov8m-starnet.yaml",
+      "category": "backbone",
+      "description": "StarNet: 星形运算轻量网络",
+      "paper": "StarNet (2024)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-starnet",
+      "display_name": "YOLOv8l+StarNet: 星形运算轻量网络",
+      "filename": "yolov8l-starnet.yaml",
+      "category": "backbone",
+      "description": "StarNet: 星形运算轻量网络",
+      "paper": "StarNet (2024)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-starnet",
+      "display_name": "YOLOv8x+StarNet: 星形运算轻量网络",
+      "filename": "yolov8x-starnet.yaml",
+      "category": "backbone",
+      "description": "StarNet: 星形运算轻量网络",
+      "paper": "StarNet (2024)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-pkinet",
+      "display_name": "YOLOv8s+PKINet: 多分支多尺度轻量卷积",
+      "filename": "yolov8s-pkinet.yaml",
+      "category": "backbone",
+      "description": "PKINet: 多分支多尺度轻量卷积",
+      "paper": "PKINet (AAAI 2024)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-pkinet",
+      "display_name": "YOLOv8m+PKINet: 多分支多尺度轻量卷积",
+      "filename": "yolov8m-pkinet.yaml",
+      "category": "backbone",
+      "description": "PKINet: 多分支多尺度轻量卷积",
+      "paper": "PKINet (AAAI 2024)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-pkinet",
+      "display_name": "YOLOv8l+PKINet: 多分支多尺度轻量卷积",
+      "filename": "yolov8l-pkinet.yaml",
+      "category": "backbone",
+      "description": "PKINet: 多分支多尺度轻量卷积",
+      "paper": "PKINet (AAAI 2024)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-pkinet",
+      "display_name": "YOLOv8x+PKINet: 多分支多尺度轻量卷积",
+      "filename": "yolov8x-pkinet.yaml",
+      "category": "backbone",
+      "description": "PKINet: 多分支多尺度轻量卷积",
+      "paper": "PKINet (AAAI 2024)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-dbb",
+      "display_name": "YOLOv8s+Diverse Branch Block: 多分支重参数化",
+      "filename": "yolov8s-dbb.yaml",
+      "category": "backbone",
+      "description": "Diverse Branch Block: 多分支重参数化",
+      "paper": "DBB (CVPR 2021)",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-dbb",
+      "display_name": "YOLOv8m+Diverse Branch Block: 多分支重参数化",
+      "filename": "yolov8m-dbb.yaml",
+      "category": "backbone",
+      "description": "Diverse Branch Block: 多分支重参数化",
+      "paper": "DBB (CVPR 2021)",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-dbb",
+      "display_name": "YOLOv8l+Diverse Branch Block: 多分支重参数化",
+      "filename": "yolov8l-dbb.yaml",
+      "category": "backbone",
+      "description": "Diverse Branch Block: 多分支重参数化",
+      "paper": "DBB (CVPR 2021)",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-dbb",
+      "display_name": "YOLOv8x+Diverse Branch Block: 多分支重参数化",
+      "filename": "yolov8x-dbb.yaml",
+      "category": "backbone",
+      "description": "Diverse Branch Block: 多分支重参数化",
+      "paper": "DBB (CVPR 2021)",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-ghost-cbam",
+      "display_name": "YOLOv8s+GhostNet + CBAM: 轻量化+注意力组合",
+      "filename": "yolov8s-ghost-cbam.yaml",
+      "category": "backbone",
+      "description": "GhostNet + CBAM: 轻量化+注意力组合",
+      "paper": "GhostNet + CBAM",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-ghost-cbam",
+      "display_name": "YOLOv8m+GhostNet + CBAM: 轻量化+注意力组合",
+      "filename": "yolov8m-ghost-cbam.yaml",
+      "category": "backbone",
+      "description": "GhostNet + CBAM: 轻量化+注意力组合",
+      "paper": "GhostNet + CBAM",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-ghost-cbam",
+      "display_name": "YOLOv8l+GhostNet + CBAM: 轻量化+注意力组合",
+      "filename": "yolov8l-ghost-cbam.yaml",
+      "category": "backbone",
+      "description": "GhostNet + CBAM: 轻量化+注意力组合",
+      "paper": "GhostNet + CBAM",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-ghost-cbam",
+      "display_name": "YOLOv8x+GhostNet + CBAM: 轻量化+注意力组合",
+      "filename": "yolov8x-ghost-cbam.yaml",
+      "category": "backbone",
+      "description": "GhostNet + CBAM: 轻量化+注意力组合",
+      "paper": "GhostNet + CBAM",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-faster-afpn",
+      "display_name": "YOLOv8s+FasterNet + AFPN: 轻量骨干+先进Neck",
+      "filename": "yolov8s-faster-afpn.yaml",
+      "category": "backbone",
+      "description": "FasterNet + AFPN: 轻量骨干+先进Neck",
+      "paper": "FasterNet + AFPN",
+      "tags": [
+        "backbone",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-faster-afpn",
+      "display_name": "YOLOv8m+FasterNet + AFPN: 轻量骨干+先进Neck",
+      "filename": "yolov8m-faster-afpn.yaml",
+      "category": "backbone",
+      "description": "FasterNet + AFPN: 轻量骨干+先进Neck",
+      "paper": "FasterNet + AFPN",
+      "tags": [
+        "backbone",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-faster-afpn",
+      "display_name": "YOLOv8l+FasterNet + AFPN: 轻量骨干+先进Neck",
+      "filename": "yolov8l-faster-afpn.yaml",
+      "category": "backbone",
+      "description": "FasterNet + AFPN: 轻量骨干+先进Neck",
+      "paper": "FasterNet + AFPN",
+      "tags": [
+        "backbone",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-faster-afpn",
+      "display_name": "YOLOv8x+FasterNet + AFPN: 轻量骨干+先进Neck",
+      "filename": "yolov8x-faster-afpn.yaml",
+      "category": "backbone",
+      "description": "FasterNet + AFPN: 轻量骨干+先进Neck",
+      "paper": "FasterNet + AFPN",
+      "tags": [
+        "backbone",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8n-afpn",
+      "display_name": "YOLOv8n+AFPN: 渐近特征金字塔网络",
+      "filename": "yolov8n-afpn.yaml",
+      "category": "neck",
+      "description": "AFPN: 渐近特征金字塔网络",
+      "paper": "AFPN (CVPR 2023)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-bifpn",
+      "display_name": "YOLOv8n+BiFPN: 加权双向特征金字塔",
+      "filename": "yolov8n-bifpn.yaml",
+      "category": "neck",
+      "description": "BiFPN: 加权双向特征金字塔",
+      "paper": "EfficientDet / BiFPN (CVPR 2020)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-goldyolo",
+      "display_name": "YOLOv8n+Gold-YOLO: 信息聚集-分发机制",
+      "filename": "yolov8n-goldyolo.yaml",
+      "category": "neck",
+      "description": "Gold-YOLO: 信息聚集-分发机制",
+      "paper": "Gold-YOLO (NeurIPS 2023)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-panet",
+      "display_name": "YOLOv8n+PANet: 增强路径聚合网络",
+      "filename": "yolov8n-panet.yaml",
+      "category": "neck",
+      "description": "PANet: 增强路径聚合网络",
+      "paper": "PANet (CVPR 2018)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-asf",
+      "display_name": "YOLOv8n+ASF: 自适应空间特征融合",
+      "filename": "yolov8n-asf.yaml",
+      "category": "neck",
+      "description": "ASF: 自适应空间特征融合",
+      "paper": "ASFF (2019)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-slimneck",
+      "display_name": "YOLOv8n+SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "filename": "yolov8n-slimneck.yaml",
+      "category": "neck",
+      "description": "SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "paper": "Slim-neck by GSConv (2022)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-dyhead",
+      "display_name": "YOLOv8n+DyHead: 动态检测头，注意力+尺度+空间",
+      "filename": "yolov8n-dyhead.yaml",
+      "category": "neck",
+      "description": "DyHead: 动态检测头，注意力+尺度+空间",
+      "paper": "DyHead (CVPR 2022)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-repncsp",
+      "display_name": "YOLOv8n+RepNCSPELAN4: 重参数化CSP模块",
+      "filename": "yolov8n-repncsp.yaml",
+      "category": "neck",
+      "description": "RepNCSPELAN4: 重参数化CSP模块",
+      "paper": "YOLOv9 (2024)",
+      "tags": [
+        "neck",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-afpn",
+      "display_name": "YOLOv8s+AFPN: 渐近特征金字塔网络",
+      "filename": "yolov8s-afpn.yaml",
+      "category": "neck",
+      "description": "AFPN: 渐近特征金字塔网络",
+      "paper": "AFPN (CVPR 2023)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-afpn",
+      "display_name": "YOLOv8m+AFPN: 渐近特征金字塔网络",
+      "filename": "yolov8m-afpn.yaml",
+      "category": "neck",
+      "description": "AFPN: 渐近特征金字塔网络",
+      "paper": "AFPN (CVPR 2023)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-afpn",
+      "display_name": "YOLOv8l+AFPN: 渐近特征金字塔网络",
+      "filename": "yolov8l-afpn.yaml",
+      "category": "neck",
+      "description": "AFPN: 渐近特征金字塔网络",
+      "paper": "AFPN (CVPR 2023)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-afpn",
+      "display_name": "YOLOv8x+AFPN: 渐近特征金字塔网络",
+      "filename": "yolov8x-afpn.yaml",
+      "category": "neck",
+      "description": "AFPN: 渐近特征金字塔网络",
+      "paper": "AFPN (CVPR 2023)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-bifpn",
+      "display_name": "YOLOv8s+BiFPN: 加权双向特征金字塔",
+      "filename": "yolov8s-bifpn.yaml",
+      "category": "neck",
+      "description": "BiFPN: 加权双向特征金字塔",
+      "paper": "EfficientDet / BiFPN (CVPR 2020)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-bifpn",
+      "display_name": "YOLOv8m+BiFPN: 加权双向特征金字塔",
+      "filename": "yolov8m-bifpn.yaml",
+      "category": "neck",
+      "description": "BiFPN: 加权双向特征金字塔",
+      "paper": "EfficientDet / BiFPN (CVPR 2020)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-bifpn",
+      "display_name": "YOLOv8l+BiFPN: 加权双向特征金字塔",
+      "filename": "yolov8l-bifpn.yaml",
+      "category": "neck",
+      "description": "BiFPN: 加权双向特征金字塔",
+      "paper": "EfficientDet / BiFPN (CVPR 2020)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-bifpn",
+      "display_name": "YOLOv8x+BiFPN: 加权双向特征金字塔",
+      "filename": "yolov8x-bifpn.yaml",
+      "category": "neck",
+      "description": "BiFPN: 加权双向特征金字塔",
+      "paper": "EfficientDet / BiFPN (CVPR 2020)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-goldyolo",
+      "display_name": "YOLOv8s+Gold-YOLO: 信息聚集-分发机制",
+      "filename": "yolov8s-goldyolo.yaml",
+      "category": "neck",
+      "description": "Gold-YOLO: 信息聚集-分发机制",
+      "paper": "Gold-YOLO (NeurIPS 2023)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-goldyolo",
+      "display_name": "YOLOv8m+Gold-YOLO: 信息聚集-分发机制",
+      "filename": "yolov8m-goldyolo.yaml",
+      "category": "neck",
+      "description": "Gold-YOLO: 信息聚集-分发机制",
+      "paper": "Gold-YOLO (NeurIPS 2023)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-goldyolo",
+      "display_name": "YOLOv8l+Gold-YOLO: 信息聚集-分发机制",
+      "filename": "yolov8l-goldyolo.yaml",
+      "category": "neck",
+      "description": "Gold-YOLO: 信息聚集-分发机制",
+      "paper": "Gold-YOLO (NeurIPS 2023)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-goldyolo",
+      "display_name": "YOLOv8x+Gold-YOLO: 信息聚集-分发机制",
+      "filename": "yolov8x-goldyolo.yaml",
+      "category": "neck",
+      "description": "Gold-YOLO: 信息聚集-分发机制",
+      "paper": "Gold-YOLO (NeurIPS 2023)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-panet",
+      "display_name": "YOLOv8s+PANet: 增强路径聚合网络",
+      "filename": "yolov8s-panet.yaml",
+      "category": "neck",
+      "description": "PANet: 增强路径聚合网络",
+      "paper": "PANet (CVPR 2018)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-panet",
+      "display_name": "YOLOv8m+PANet: 增强路径聚合网络",
+      "filename": "yolov8m-panet.yaml",
+      "category": "neck",
+      "description": "PANet: 增强路径聚合网络",
+      "paper": "PANet (CVPR 2018)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-panet",
+      "display_name": "YOLOv8l+PANet: 增强路径聚合网络",
+      "filename": "yolov8l-panet.yaml",
+      "category": "neck",
+      "description": "PANet: 增强路径聚合网络",
+      "paper": "PANet (CVPR 2018)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-panet",
+      "display_name": "YOLOv8x+PANet: 增强路径聚合网络",
+      "filename": "yolov8x-panet.yaml",
+      "category": "neck",
+      "description": "PANet: 增强路径聚合网络",
+      "paper": "PANet (CVPR 2018)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-asf",
+      "display_name": "YOLOv8s+ASF: 自适应空间特征融合",
+      "filename": "yolov8s-asf.yaml",
+      "category": "neck",
+      "description": "ASF: 自适应空间特征融合",
+      "paper": "ASFF (2019)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-asf",
+      "display_name": "YOLOv8m+ASF: 自适应空间特征融合",
+      "filename": "yolov8m-asf.yaml",
+      "category": "neck",
+      "description": "ASF: 自适应空间特征融合",
+      "paper": "ASFF (2019)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-asf",
+      "display_name": "YOLOv8l+ASF: 自适应空间特征融合",
+      "filename": "yolov8l-asf.yaml",
+      "category": "neck",
+      "description": "ASF: 自适应空间特征融合",
+      "paper": "ASFF (2019)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-asf",
+      "display_name": "YOLOv8x+ASF: 自适应空间特征融合",
+      "filename": "yolov8x-asf.yaml",
+      "category": "neck",
+      "description": "ASF: 自适应空间特征融合",
+      "paper": "ASFF (2019)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-slimneck",
+      "display_name": "YOLOv8s+SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "filename": "yolov8s-slimneck.yaml",
+      "category": "neck",
+      "description": "SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "paper": "Slim-neck by GSConv (2022)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-slimneck",
+      "display_name": "YOLOv8m+SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "filename": "yolov8m-slimneck.yaml",
+      "category": "neck",
+      "description": "SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "paper": "Slim-neck by GSConv (2022)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-slimneck",
+      "display_name": "YOLOv8l+SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "filename": "yolov8l-slimneck.yaml",
+      "category": "neck",
+      "description": "SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "paper": "Slim-neck by GSConv (2022)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-slimneck",
+      "display_name": "YOLOv8x+SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "filename": "yolov8x-slimneck.yaml",
+      "category": "neck",
+      "description": "SlimNeck: GSConv+VoVGSCSP轻量Neck",
+      "paper": "Slim-neck by GSConv (2022)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-dyhead",
+      "display_name": "YOLOv8s+DyHead: 动态检测头，注意力+尺度+空间",
+      "filename": "yolov8s-dyhead.yaml",
+      "category": "neck",
+      "description": "DyHead: 动态检测头，注意力+尺度+空间",
+      "paper": "DyHead (CVPR 2022)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-dyhead",
+      "display_name": "YOLOv8m+DyHead: 动态检测头，注意力+尺度+空间",
+      "filename": "yolov8m-dyhead.yaml",
+      "category": "neck",
+      "description": "DyHead: 动态检测头，注意力+尺度+空间",
+      "paper": "DyHead (CVPR 2022)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-dyhead",
+      "display_name": "YOLOv8l+DyHead: 动态检测头，注意力+尺度+空间",
+      "filename": "yolov8l-dyhead.yaml",
+      "category": "neck",
+      "description": "DyHead: 动态检测头，注意力+尺度+空间",
+      "paper": "DyHead (CVPR 2022)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-dyhead",
+      "display_name": "YOLOv8x+DyHead: 动态检测头，注意力+尺度+空间",
+      "filename": "yolov8x-dyhead.yaml",
+      "category": "neck",
+      "description": "DyHead: 动态检测头，注意力+尺度+空间",
+      "paper": "DyHead (CVPR 2022)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-repncsp",
+      "display_name": "YOLOv8s+RepNCSPELAN4: 重参数化CSP模块",
+      "filename": "yolov8s-repncsp.yaml",
+      "category": "neck",
+      "description": "RepNCSPELAN4: 重参数化CSP模块",
+      "paper": "YOLOv9 (2024)",
+      "tags": [
+        "neck",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-repncsp",
+      "display_name": "YOLOv8m+RepNCSPELAN4: 重参数化CSP模块",
+      "filename": "yolov8m-repncsp.yaml",
+      "category": "neck",
+      "description": "RepNCSPELAN4: 重参数化CSP模块",
+      "paper": "YOLOv9 (2024)",
+      "tags": [
+        "neck",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-repncsp",
+      "display_name": "YOLOv8l+RepNCSPELAN4: 重参数化CSP模块",
+      "filename": "yolov8l-repncsp.yaml",
+      "category": "neck",
+      "description": "RepNCSPELAN4: 重参数化CSP模块",
+      "paper": "YOLOv9 (2024)",
+      "tags": [
+        "neck",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-repncsp",
+      "display_name": "YOLOv8x+RepNCSPELAN4: 重参数化CSP模块",
+      "filename": "yolov8x-repncsp.yaml",
+      "category": "neck",
+      "description": "RepNCSPELAN4: 重参数化CSP模块",
+      "paper": "YOLOv9 (2024)",
+      "tags": [
+        "neck",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8n-small-head",
+      "display_name": "YOLOv8n+轻量检测头: 减少检测头通道数",
+      "filename": "yolov8n-small-head.yaml",
+      "category": "head",
+      "description": "轻量检测头: 减少检测头通道数",
+      "paper": "YOLO-Lite系列",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-decoupled",
+      "display_name": "YOLOv8n+解耦检测头: 分类和回归分支分离",
+      "filename": "yolov8n-decoupled.yaml",
+      "category": "head",
+      "description": "解耦检测头: 分类和回归分支分离",
+      "paper": "YOLOX (2021)",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-task-align",
+      "display_name": "YOLOv8n+TaskAligned: 任务对齐检测头",
+      "filename": "yolov8n-task-align.yaml",
+      "category": "head",
+      "description": "TaskAligned: 任务对齐检测头",
+      "paper": "TOOD (ICCV 2021)",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-lion",
+      "display_name": "YOLOv8n+Lion优化器: 使用Lion替代SGD/Adam",
+      "filename": "yolov8n-lion.yaml",
+      "category": "head",
+      "description": "Lion优化器: 使用Lion替代SGD/Adam",
+      "paper": "Lion (2023)",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-wise-iou",
+      "display_name": "YOLOv8n+Wise-IoU: 动态非单调聚焦机制",
+      "filename": "yolov8n-wise-iou.yaml",
+      "category": "head",
+      "description": "Wise-IoU: 动态非单调聚焦机制",
+      "paper": "Wise-IoU (2023)",
+      "tags": [
+        "head",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-small-head",
+      "display_name": "YOLOv8s+轻量检测头: 减少检测头通道数",
+      "filename": "yolov8s-small-head.yaml",
+      "category": "head",
+      "description": "轻量检测头: 减少检测头通道数",
+      "paper": "YOLO-Lite系列",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-small-head",
+      "display_name": "YOLOv8m+轻量检测头: 减少检测头通道数",
+      "filename": "yolov8m-small-head.yaml",
+      "category": "head",
+      "description": "轻量检测头: 减少检测头通道数",
+      "paper": "YOLO-Lite系列",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-small-head",
+      "display_name": "YOLOv8l+轻量检测头: 减少检测头通道数",
+      "filename": "yolov8l-small-head.yaml",
+      "category": "head",
+      "description": "轻量检测头: 减少检测头通道数",
+      "paper": "YOLO-Lite系列",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-small-head",
+      "display_name": "YOLOv8x+轻量检测头: 减少检测头通道数",
+      "filename": "yolov8x-small-head.yaml",
+      "category": "head",
+      "description": "轻量检测头: 减少检测头通道数",
+      "paper": "YOLO-Lite系列",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-decoupled",
+      "display_name": "YOLOv8s+解耦检测头: 分类和回归分支分离",
+      "filename": "yolov8s-decoupled.yaml",
+      "category": "head",
+      "description": "解耦检测头: 分类和回归分支分离",
+      "paper": "YOLOX (2021)",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-decoupled",
+      "display_name": "YOLOv8m+解耦检测头: 分类和回归分支分离",
+      "filename": "yolov8m-decoupled.yaml",
+      "category": "head",
+      "description": "解耦检测头: 分类和回归分支分离",
+      "paper": "YOLOX (2021)",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-decoupled",
+      "display_name": "YOLOv8l+解耦检测头: 分类和回归分支分离",
+      "filename": "yolov8l-decoupled.yaml",
+      "category": "head",
+      "description": "解耦检测头: 分类和回归分支分离",
+      "paper": "YOLOX (2021)",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-decoupled",
+      "display_name": "YOLOv8x+解耦检测头: 分类和回归分支分离",
+      "filename": "yolov8x-decoupled.yaml",
+      "category": "head",
+      "description": "解耦检测头: 分类和回归分支分离",
+      "paper": "YOLOX (2021)",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-task-align",
+      "display_name": "YOLOv8s+TaskAligned: 任务对齐检测头",
+      "filename": "yolov8s-task-align.yaml",
+      "category": "head",
+      "description": "TaskAligned: 任务对齐检测头",
+      "paper": "TOOD (ICCV 2021)",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-task-align",
+      "display_name": "YOLOv8m+TaskAligned: 任务对齐检测头",
+      "filename": "yolov8m-task-align.yaml",
+      "category": "head",
+      "description": "TaskAligned: 任务对齐检测头",
+      "paper": "TOOD (ICCV 2021)",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-task-align",
+      "display_name": "YOLOv8l+TaskAligned: 任务对齐检测头",
+      "filename": "yolov8l-task-align.yaml",
+      "category": "head",
+      "description": "TaskAligned: 任务对齐检测头",
+      "paper": "TOOD (ICCV 2021)",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-task-align",
+      "display_name": "YOLOv8x+TaskAligned: 任务对齐检测头",
+      "filename": "yolov8x-task-align.yaml",
+      "category": "head",
+      "description": "TaskAligned: 任务对齐检测头",
+      "paper": "TOOD (ICCV 2021)",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-lion",
+      "display_name": "YOLOv8s+Lion优化器: 使用Lion替代SGD/Adam",
+      "filename": "yolov8s-lion.yaml",
+      "category": "head",
+      "description": "Lion优化器: 使用Lion替代SGD/Adam",
+      "paper": "Lion (2023)",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-lion",
+      "display_name": "YOLOv8m+Lion优化器: 使用Lion替代SGD/Adam",
+      "filename": "yolov8m-lion.yaml",
+      "category": "head",
+      "description": "Lion优化器: 使用Lion替代SGD/Adam",
+      "paper": "Lion (2023)",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-lion",
+      "display_name": "YOLOv8l+Lion优化器: 使用Lion替代SGD/Adam",
+      "filename": "yolov8l-lion.yaml",
+      "category": "head",
+      "description": "Lion优化器: 使用Lion替代SGD/Adam",
+      "paper": "Lion (2023)",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-lion",
+      "display_name": "YOLOv8x+Lion优化器: 使用Lion替代SGD/Adam",
+      "filename": "yolov8x-lion.yaml",
+      "category": "head",
+      "description": "Lion优化器: 使用Lion替代SGD/Adam",
+      "paper": "Lion (2023)",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-wise-iou",
+      "display_name": "YOLOv8s+Wise-IoU: 动态非单调聚焦机制",
+      "filename": "yolov8s-wise-iou.yaml",
+      "category": "head",
+      "description": "Wise-IoU: 动态非单调聚焦机制",
+      "paper": "Wise-IoU (2023)",
+      "tags": [
+        "head",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-wise-iou",
+      "display_name": "YOLOv8m+Wise-IoU: 动态非单调聚焦机制",
+      "filename": "yolov8m-wise-iou.yaml",
+      "category": "head",
+      "description": "Wise-IoU: 动态非单调聚焦机制",
+      "paper": "Wise-IoU (2023)",
+      "tags": [
+        "head",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-wise-iou",
+      "display_name": "YOLOv8l+Wise-IoU: 动态非单调聚焦机制",
+      "filename": "yolov8l-wise-iou.yaml",
+      "category": "head",
+      "description": "Wise-IoU: 动态非单调聚焦机制",
+      "paper": "Wise-IoU (2023)",
+      "tags": [
+        "head",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-wise-iou",
+      "display_name": "YOLOv8x+Wise-IoU: 动态非单调聚焦机制",
+      "filename": "yolov8x-wise-iou.yaml",
+      "category": "head",
+      "description": "Wise-IoU: 动态非单调聚焦机制",
+      "paper": "Wise-IoU (2023)",
+      "tags": [
+        "head",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8n-swin",
+      "display_name": "YOLOv8n+Swin Transformer: 滑动窗口自注意力",
+      "filename": "yolov8n-swin.yaml",
+      "category": "transformer",
+      "description": "Swin Transformer: 滑动窗口自注意力",
+      "paper": "Swin Transformer (ICCV 2021 Best Paper)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-deformable-detr",
+      "display_name": "YOLOv8n+Deformable DETR: 可变形注意力检测头",
+      "filename": "yolov8n-deformable-detr.yaml",
+      "category": "transformer",
+      "description": "Deformable DETR: 可变形注意力检测头",
+      "paper": "Deformable DETR (ICLR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-botnet",
+      "display_name": "YOLOv8n+BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "filename": "yolov8n-botnet.yaml",
+      "category": "transformer",
+      "description": "BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "paper": "BoTNet (CVPR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-coatnet",
+      "display_name": "YOLOv8n+CoAtNet: 卷积+注意力混合设计",
+      "filename": "yolov8n-coatnet.yaml",
+      "category": "transformer",
+      "description": "CoAtNet: 卷积+注意力混合设计",
+      "paper": "CoAtNet (NeurIPS 2021)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-mobilevit",
+      "display_name": "YOLOv8n+MobileViT: 轻量视觉Transformer",
+      "filename": "yolov8n-mobilevit.yaml",
+      "category": "transformer",
+      "description": "MobileViT: 轻量视觉Transformer",
+      "paper": "MobileViT (ICLR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-evanet",
+      "display_name": "YOLOv8n+EVA: 探索视觉注意力大模型",
+      "filename": "yolov8n-evanet.yaml",
+      "category": "transformer",
+      "description": "EVA: 探索视觉注意力大模型",
+      "paper": "EVA (CVPR 2023)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-cswin",
+      "display_name": "YOLOv8n+CSWin Transformer: 十字形窗口注意力",
+      "filename": "yolov8n-cswin.yaml",
+      "category": "transformer",
+      "description": "CSWin Transformer: 十字形窗口注意力",
+      "paper": "CSWin (CVPR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-swin",
+      "display_name": "YOLOv8s+Swin Transformer: 滑动窗口自注意力",
+      "filename": "yolov8s-swin.yaml",
+      "category": "transformer",
+      "description": "Swin Transformer: 滑动窗口自注意力",
+      "paper": "Swin Transformer (ICCV 2021 Best Paper)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-swin",
+      "display_name": "YOLOv8m+Swin Transformer: 滑动窗口自注意力",
+      "filename": "yolov8m-swin.yaml",
+      "category": "transformer",
+      "description": "Swin Transformer: 滑动窗口自注意力",
+      "paper": "Swin Transformer (ICCV 2021 Best Paper)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-swin",
+      "display_name": "YOLOv8l+Swin Transformer: 滑动窗口自注意力",
+      "filename": "yolov8l-swin.yaml",
+      "category": "transformer",
+      "description": "Swin Transformer: 滑动窗口自注意力",
+      "paper": "Swin Transformer (ICCV 2021 Best Paper)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-swin",
+      "display_name": "YOLOv8x+Swin Transformer: 滑动窗口自注意力",
+      "filename": "yolov8x-swin.yaml",
+      "category": "transformer",
+      "description": "Swin Transformer: 滑动窗口自注意力",
+      "paper": "Swin Transformer (ICCV 2021 Best Paper)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-deformable-detr",
+      "display_name": "YOLOv8s+Deformable DETR: 可变形注意力检测头",
+      "filename": "yolov8s-deformable-detr.yaml",
+      "category": "transformer",
+      "description": "Deformable DETR: 可变形注意力检测头",
+      "paper": "Deformable DETR (ICLR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-deformable-detr",
+      "display_name": "YOLOv8m+Deformable DETR: 可变形注意力检测头",
+      "filename": "yolov8m-deformable-detr.yaml",
+      "category": "transformer",
+      "description": "Deformable DETR: 可变形注意力检测头",
+      "paper": "Deformable DETR (ICLR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-deformable-detr",
+      "display_name": "YOLOv8l+Deformable DETR: 可变形注意力检测头",
+      "filename": "yolov8l-deformable-detr.yaml",
+      "category": "transformer",
+      "description": "Deformable DETR: 可变形注意力检测头",
+      "paper": "Deformable DETR (ICLR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-deformable-detr",
+      "display_name": "YOLOv8x+Deformable DETR: 可变形注意力检测头",
+      "filename": "yolov8x-deformable-detr.yaml",
+      "category": "transformer",
+      "description": "Deformable DETR: 可变形注意力检测头",
+      "paper": "Deformable DETR (ICLR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-botnet",
+      "display_name": "YOLOv8s+BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "filename": "yolov8s-botnet.yaml",
+      "category": "transformer",
+      "description": "BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "paper": "BoTNet (CVPR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-botnet",
+      "display_name": "YOLOv8m+BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "filename": "yolov8m-botnet.yaml",
+      "category": "transformer",
+      "description": "BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "paper": "BoTNet (CVPR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-botnet",
+      "display_name": "YOLOv8l+BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "filename": "yolov8l-botnet.yaml",
+      "category": "transformer",
+      "description": "BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "paper": "BoTNet (CVPR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-botnet",
+      "display_name": "YOLOv8x+BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "filename": "yolov8x-botnet.yaml",
+      "category": "transformer",
+      "description": "BoTNet: 瓶颈Transformer，MHSA替换最后C2f",
+      "paper": "BoTNet (CVPR 2021)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-coatnet",
+      "display_name": "YOLOv8s+CoAtNet: 卷积+注意力混合设计",
+      "filename": "yolov8s-coatnet.yaml",
+      "category": "transformer",
+      "description": "CoAtNet: 卷积+注意力混合设计",
+      "paper": "CoAtNet (NeurIPS 2021)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-coatnet",
+      "display_name": "YOLOv8m+CoAtNet: 卷积+注意力混合设计",
+      "filename": "yolov8m-coatnet.yaml",
+      "category": "transformer",
+      "description": "CoAtNet: 卷积+注意力混合设计",
+      "paper": "CoAtNet (NeurIPS 2021)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-coatnet",
+      "display_name": "YOLOv8l+CoAtNet: 卷积+注意力混合设计",
+      "filename": "yolov8l-coatnet.yaml",
+      "category": "transformer",
+      "description": "CoAtNet: 卷积+注意力混合设计",
+      "paper": "CoAtNet (NeurIPS 2021)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-coatnet",
+      "display_name": "YOLOv8x+CoAtNet: 卷积+注意力混合设计",
+      "filename": "yolov8x-coatnet.yaml",
+      "category": "transformer",
+      "description": "CoAtNet: 卷积+注意力混合设计",
+      "paper": "CoAtNet (NeurIPS 2021)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-mobilevit",
+      "display_name": "YOLOv8s+MobileViT: 轻量视觉Transformer",
+      "filename": "yolov8s-mobilevit.yaml",
+      "category": "transformer",
+      "description": "MobileViT: 轻量视觉Transformer",
+      "paper": "MobileViT (ICLR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-mobilevit",
+      "display_name": "YOLOv8m+MobileViT: 轻量视觉Transformer",
+      "filename": "yolov8m-mobilevit.yaml",
+      "category": "transformer",
+      "description": "MobileViT: 轻量视觉Transformer",
+      "paper": "MobileViT (ICLR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-mobilevit",
+      "display_name": "YOLOv8l+MobileViT: 轻量视觉Transformer",
+      "filename": "yolov8l-mobilevit.yaml",
+      "category": "transformer",
+      "description": "MobileViT: 轻量视觉Transformer",
+      "paper": "MobileViT (ICLR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-mobilevit",
+      "display_name": "YOLOv8x+MobileViT: 轻量视觉Transformer",
+      "filename": "yolov8x-mobilevit.yaml",
+      "category": "transformer",
+      "description": "MobileViT: 轻量视觉Transformer",
+      "paper": "MobileViT (ICLR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-evanet",
+      "display_name": "YOLOv8s+EVA: 探索视觉注意力大模型",
+      "filename": "yolov8s-evanet.yaml",
+      "category": "transformer",
+      "description": "EVA: 探索视觉注意力大模型",
+      "paper": "EVA (CVPR 2023)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-evanet",
+      "display_name": "YOLOv8m+EVA: 探索视觉注意力大模型",
+      "filename": "yolov8m-evanet.yaml",
+      "category": "transformer",
+      "description": "EVA: 探索视觉注意力大模型",
+      "paper": "EVA (CVPR 2023)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-evanet",
+      "display_name": "YOLOv8l+EVA: 探索视觉注意力大模型",
+      "filename": "yolov8l-evanet.yaml",
+      "category": "transformer",
+      "description": "EVA: 探索视觉注意力大模型",
+      "paper": "EVA (CVPR 2023)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-evanet",
+      "display_name": "YOLOv8x+EVA: 探索视觉注意力大模型",
+      "filename": "yolov8x-evanet.yaml",
+      "category": "transformer",
+      "description": "EVA: 探索视觉注意力大模型",
+      "paper": "EVA (CVPR 2023)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-cswin",
+      "display_name": "YOLOv8s+CSWin Transformer: 十字形窗口注意力",
+      "filename": "yolov8s-cswin.yaml",
+      "category": "transformer",
+      "description": "CSWin Transformer: 十字形窗口注意力",
+      "paper": "CSWin (CVPR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-cswin",
+      "display_name": "YOLOv8m+CSWin Transformer: 十字形窗口注意力",
+      "filename": "yolov8m-cswin.yaml",
+      "category": "transformer",
+      "description": "CSWin Transformer: 十字形窗口注意力",
+      "paper": "CSWin (CVPR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-cswin",
+      "display_name": "YOLOv8l+CSWin Transformer: 十字形窗口注意力",
+      "filename": "yolov8l-cswin.yaml",
+      "category": "transformer",
+      "description": "CSWin Transformer: 十字形窗口注意力",
+      "paper": "CSWin (CVPR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-cswin",
+      "display_name": "YOLOv8x+CSWin Transformer: 十字形窗口注意力",
+      "filename": "yolov8x-cswin.yaml",
+      "category": "transformer",
+      "description": "CSWin Transformer: 十字形窗口注意力",
+      "paper": "CSWin (CVPR 2022)",
+      "tags": [
+        "transformer",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8n-siou",
+      "display_name": "YOLOv8n+SIoU: 考虑角度成本的IoU损失",
+      "filename": "yolov8n-siou.yaml",
+      "category": "loss",
+      "description": "SIoU: 考虑角度成本的IoU损失",
+      "paper": "SIoU (2022)",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-eiou",
+      "display_name": "YOLOv8n+EIoU: 高效IoU，分离宽高惩罚",
+      "filename": "yolov8n-eiou.yaml",
+      "category": "loss",
+      "description": "EIoU: 高效IoU，分离宽高惩罚",
+      "paper": "Focal-EIoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-alpha-iou",
+      "display_name": "YOLOv8n+Alpha-IoU: 幂变换IoU损失族",
+      "filename": "yolov8n-alpha-iou.yaml",
+      "category": "loss",
+      "description": "Alpha-IoU: 幂变换IoU损失族",
+      "paper": "Alpha-IoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-focal-loss",
+      "display_name": "YOLOv8n+Focal Loss: 聚焦难样本的分类损失",
+      "filename": "yolov8n-focal-loss.yaml",
+      "category": "loss",
+      "description": "Focal Loss: 聚焦难样本的分类损失",
+      "paper": "Focal Loss (ICCV 2017)",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-slideloss",
+      "display_name": "YOLOv8n+SlideLoss: 自适应阈值滑动损失",
+      "filename": "yolov8n-slideloss.yaml",
+      "category": "loss",
+      "description": "SlideLoss: 自适应阈值滑动损失",
+      "paper": "YOLOv5 (2020)",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8n-varifocal",
+      "display_name": "YOLOv8n+Varifocal Loss: 变焦损失，IoU感知分类",
+      "filename": "yolov8n-varifocal.yaml",
+      "category": "loss",
+      "description": "Varifocal Loss: 变焦损失，IoU感知分类",
+      "paper": "VarifocalNet (CVPR 2021)",
+      "tags": [
+        "loss",
+        "yolov8n"
+      ]
+    },
+    {
+      "name": "yolov8s-siou",
+      "display_name": "YOLOv8s+SIoU: 考虑角度成本的IoU损失",
+      "filename": "yolov8s-siou.yaml",
+      "category": "loss",
+      "description": "SIoU: 考虑角度成本的IoU损失",
+      "paper": "SIoU (2022)",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-siou",
+      "display_name": "YOLOv8m+SIoU: 考虑角度成本的IoU损失",
+      "filename": "yolov8m-siou.yaml",
+      "category": "loss",
+      "description": "SIoU: 考虑角度成本的IoU损失",
+      "paper": "SIoU (2022)",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-siou",
+      "display_name": "YOLOv8l+SIoU: 考虑角度成本的IoU损失",
+      "filename": "yolov8l-siou.yaml",
+      "category": "loss",
+      "description": "SIoU: 考虑角度成本的IoU损失",
+      "paper": "SIoU (2022)",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-siou",
+      "display_name": "YOLOv8x+SIoU: 考虑角度成本的IoU损失",
+      "filename": "yolov8x-siou.yaml",
+      "category": "loss",
+      "description": "SIoU: 考虑角度成本的IoU损失",
+      "paper": "SIoU (2022)",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-eiou",
+      "display_name": "YOLOv8s+EIoU: 高效IoU，分离宽高惩罚",
+      "filename": "yolov8s-eiou.yaml",
+      "category": "loss",
+      "description": "EIoU: 高效IoU，分离宽高惩罚",
+      "paper": "Focal-EIoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-eiou",
+      "display_name": "YOLOv8m+EIoU: 高效IoU，分离宽高惩罚",
+      "filename": "yolov8m-eiou.yaml",
+      "category": "loss",
+      "description": "EIoU: 高效IoU，分离宽高惩罚",
+      "paper": "Focal-EIoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-eiou",
+      "display_name": "YOLOv8l+EIoU: 高效IoU，分离宽高惩罚",
+      "filename": "yolov8l-eiou.yaml",
+      "category": "loss",
+      "description": "EIoU: 高效IoU，分离宽高惩罚",
+      "paper": "Focal-EIoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-eiou",
+      "display_name": "YOLOv8x+EIoU: 高效IoU，分离宽高惩罚",
+      "filename": "yolov8x-eiou.yaml",
+      "category": "loss",
+      "description": "EIoU: 高效IoU，分离宽高惩罚",
+      "paper": "Focal-EIoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-alpha-iou",
+      "display_name": "YOLOv8s+Alpha-IoU: 幂变换IoU损失族",
+      "filename": "yolov8s-alpha-iou.yaml",
+      "category": "loss",
+      "description": "Alpha-IoU: 幂变换IoU损失族",
+      "paper": "Alpha-IoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-alpha-iou",
+      "display_name": "YOLOv8m+Alpha-IoU: 幂变换IoU损失族",
+      "filename": "yolov8m-alpha-iou.yaml",
+      "category": "loss",
+      "description": "Alpha-IoU: 幂变换IoU损失族",
+      "paper": "Alpha-IoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-alpha-iou",
+      "display_name": "YOLOv8l+Alpha-IoU: 幂变换IoU损失族",
+      "filename": "yolov8l-alpha-iou.yaml",
+      "category": "loss",
+      "description": "Alpha-IoU: 幂变换IoU损失族",
+      "paper": "Alpha-IoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-alpha-iou",
+      "display_name": "YOLOv8x+Alpha-IoU: 幂变换IoU损失族",
+      "filename": "yolov8x-alpha-iou.yaml",
+      "category": "loss",
+      "description": "Alpha-IoU: 幂变换IoU损失族",
+      "paper": "Alpha-IoU (2021)",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-focal-loss",
+      "display_name": "YOLOv8s+Focal Loss: 聚焦难样本的分类损失",
+      "filename": "yolov8s-focal-loss.yaml",
+      "category": "loss",
+      "description": "Focal Loss: 聚焦难样本的分类损失",
+      "paper": "Focal Loss (ICCV 2017)",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-focal-loss",
+      "display_name": "YOLOv8m+Focal Loss: 聚焦难样本的分类损失",
+      "filename": "yolov8m-focal-loss.yaml",
+      "category": "loss",
+      "description": "Focal Loss: 聚焦难样本的分类损失",
+      "paper": "Focal Loss (ICCV 2017)",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-focal-loss",
+      "display_name": "YOLOv8l+Focal Loss: 聚焦难样本的分类损失",
+      "filename": "yolov8l-focal-loss.yaml",
+      "category": "loss",
+      "description": "Focal Loss: 聚焦难样本的分类损失",
+      "paper": "Focal Loss (ICCV 2017)",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-focal-loss",
+      "display_name": "YOLOv8x+Focal Loss: 聚焦难样本的分类损失",
+      "filename": "yolov8x-focal-loss.yaml",
+      "category": "loss",
+      "description": "Focal Loss: 聚焦难样本的分类损失",
+      "paper": "Focal Loss (ICCV 2017)",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-slideloss",
+      "display_name": "YOLOv8s+SlideLoss: 自适应阈值滑动损失",
+      "filename": "yolov8s-slideloss.yaml",
+      "category": "loss",
+      "description": "SlideLoss: 自适应阈值滑动损失",
+      "paper": "YOLOv5 (2020)",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-slideloss",
+      "display_name": "YOLOv8m+SlideLoss: 自适应阈值滑动损失",
+      "filename": "yolov8m-slideloss.yaml",
+      "category": "loss",
+      "description": "SlideLoss: 自适应阈值滑动损失",
+      "paper": "YOLOv5 (2020)",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-slideloss",
+      "display_name": "YOLOv8l+SlideLoss: 自适应阈值滑动损失",
+      "filename": "yolov8l-slideloss.yaml",
+      "category": "loss",
+      "description": "SlideLoss: 自适应阈值滑动损失",
+      "paper": "YOLOv5 (2020)",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-slideloss",
+      "display_name": "YOLOv8x+SlideLoss: 自适应阈值滑动损失",
+      "filename": "yolov8x-slideloss.yaml",
+      "category": "loss",
+      "description": "SlideLoss: 自适应阈值滑动损失",
+      "paper": "YOLOv5 (2020)",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    },
+    {
+      "name": "yolov8s-varifocal",
+      "display_name": "YOLOv8s+Varifocal Loss: 变焦损失，IoU感知分类",
+      "filename": "yolov8s-varifocal.yaml",
+      "category": "loss",
+      "description": "Varifocal Loss: 变焦损失，IoU感知分类",
+      "paper": "VarifocalNet (CVPR 2021)",
+      "tags": [
+        "loss",
+        "yolov8s"
+      ]
+    },
+    {
+      "name": "yolov8m-varifocal",
+      "display_name": "YOLOv8m+Varifocal Loss: 变焦损失，IoU感知分类",
+      "filename": "yolov8m-varifocal.yaml",
+      "category": "loss",
+      "description": "Varifocal Loss: 变焦损失，IoU感知分类",
+      "paper": "VarifocalNet (CVPR 2021)",
+      "tags": [
+        "loss",
+        "yolov8m"
+      ]
+    },
+    {
+      "name": "yolov8l-varifocal",
+      "display_name": "YOLOv8l+Varifocal Loss: 变焦损失，IoU感知分类",
+      "filename": "yolov8l-varifocal.yaml",
+      "category": "loss",
+      "description": "Varifocal Loss: 变焦损失，IoU感知分类",
+      "paper": "VarifocalNet (CVPR 2021)",
+      "tags": [
+        "loss",
+        "yolov8l"
+      ]
+    },
+    {
+      "name": "yolov8x-varifocal",
+      "display_name": "YOLOv8x+Varifocal Loss: 变焦损失，IoU感知分类",
+      "filename": "yolov8x-varifocal.yaml",
+      "category": "loss",
+      "description": "Varifocal Loss: 变焦损失，IoU感知分类",
+      "paper": "VarifocalNet (CVPR 2021)",
+      "tags": [
+        "loss",
+        "yolov8x"
+      ]
+    }
+  ]
+}
